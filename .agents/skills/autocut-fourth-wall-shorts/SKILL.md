@@ -10,7 +10,7 @@ Bangun engine lokal yang menerima satu klip sumber dan satu timeline JSON v1 unt
 ## Cara menjalankan fase
 
 - Mulai dari root repo AutoCut yang memuat `go.mod`, `cmd/server`, dan `web/src`. Baca [audit Fase 0](references/phase-0-audit.md) untuk melanjutkan pekerjaan awal. Periksa ulang temuan yang memengaruhi fase saat ini.
-- Gunakan skill acuan `fourth-wall-shorts` untuk skema JSON, aturan validasi, semantik waktu dan beat, aturan render, serta contoh `b1`–`b7`. Jika acuan belum tersedia, jalankan audit dan minta lokasi atau isinya sebelum Fase 1. Minta keputusan user untuk aturan yang masih ambigu sebelum mengimplementasikannya.
+- Gunakan [skill acuan fourth-wall-shorts](../fourth-wall-shorts/SKILL.md) untuk skema JSON, aturan validasi, semantik waktu dan beat, aturan render, serta contoh `b1`–`b7`. Minta keputusan user untuk aturan yang masih ambigu sebelum mengimplementasikannya.
 - Kerjakan satu fase sesuai urutan. Ikuti struktur repo dan pertahankan kompatibilitas editor, timeline, dan export AutoCut. Setelah memenuhi kriteria fase, laporkan hasil verifikasi, buat satu commit kecil yang hanya memuat perubahan fase itu, lalu tunggu review user sebelum lanjut.
 - Tunda skrip LLM, TTS, render karakter sebagai lapisan transparan terpisah, dan rig animasi hingga MVP stabil. PNG transparan untuk pose tetap bagian dari MVP.
 

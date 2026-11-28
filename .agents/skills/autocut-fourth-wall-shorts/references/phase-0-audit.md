@@ -37,11 +37,11 @@ Uji di memori menghasilkan SVG yang bisa diparse sebagai XML untuk semua enam pr
 
 ## Alat dan kontrak
 
-- Skill acuan `fourth-wall-shorts` dan contoh `b1`–`b7` belum ditemukan di AutoCut, BRollEngine, atau direktori skill pengguna yang diperiksa. Skema dan aturan persisnya diperlukan sebelum Fase 1.
+- [Skill acuan fourth-wall-shorts](../../fourth-wall-shorts/SKILL.md) memuat kontrak timeline v1 dan contoh `b1`–`b7` untuk implementasi Fase 1.
 - `ffmpeg` dan `ffprobe` 8.0.1 berjalan dari `D:/Dev/package/ffmpeg/bin`. Uji dengan video sintetis berhasil menjalankan `-filter_complex_script`.
 - `resvg` dan `rsvg-convert` belum ditemukan di PATH atau direktori paket alat lokal yang diperiksa. Rasterisasi pose belum diuji.
 
 ## Input untuk melanjutkan
 
-1. Untuk Fase 1, di mana skill acuan `fourth-wall-shorts` atau dokumen yang memuat skema serta contoh `b1`–`b7`?
+1. Review kontrak timeline v1 sebelum memulai Fase 1.
 2. Untuk Fase 2, konfirmasi apakah pose `original` cocok sebagai netral, apakah tatapan `deadpan` yang dipusatkan cocok untuk kamera, dan seperti apa mulut tertutup pada pose kaget.
