@@ -1,18 +1,18 @@
 ---
 name: autocut-fourth-wall-shorts
-description: Audit, implementasikan, atau lanjutkan MVP Engine Shorts Breaking the Fourth Wall di repo AutoCut. Gunakan untuk timeline satu klip dengan karakter SVG, render FFmpeg, API Go, dan editor beat Vue 3.
+description: Audit, implementasikan, atau lanjutkan MVP Engine Shorts Breaking the Fourth Wall di repo AutoCut. Gunakan untuk timeline dari naskah pengguna dan satu klip dengan karakter SVG, render FFmpeg, API Go, dan editor beat Vue 3.
 ---
 
 # Engine Shorts Breaking the Fourth Wall di AutoCut
 
-Bangun engine lokal yang menerima satu klip sumber dan satu timeline JSON v1 untuk menghasilkan MP4 Shorts 9:16. Karakter SVG masuk, berkomentar, menunjuk, membekukan klip, menatap kamera, dan keluar.
+Bangun engine lokal untuk menghasilkan MP4 Shorts 9:16 berdasarkan naskah yang ditulis user. Petakan naskah ke timeline JSON v1 sesuai skill acuan. Engine menerima satu klip sumber dan timeline hasil pemetaan itu. Karakter SVG masuk, berkomentar, menunjuk, membekukan klip, menatap kamera, dan keluar.
 
 ## Cara menjalankan fase
 
 - Mulai dari root repo AutoCut yang memuat `go.mod`, `cmd/server`, dan `web/src`. Baca [audit Fase 0](references/phase-0-audit.md) untuk melanjutkan pekerjaan awal. Periksa ulang temuan yang memengaruhi fase saat ini.
 - Gunakan [skill acuan fourth-wall-shorts](../fourth-wall-shorts/SKILL.md) untuk skema JSON, aturan validasi, semantik waktu dan beat, aturan render, serta contoh `b1`–`b7`. Minta keputusan user untuk aturan yang masih ambigu sebelum mengimplementasikannya.
 - Kerjakan satu fase sesuai urutan. Ikuti struktur repo dan pertahankan kompatibilitas editor, timeline, dan export AutoCut. Setelah memenuhi kriteria fase, laporkan hasil verifikasi, buat satu commit kecil yang hanya memuat perubahan fase itu, lalu tunggu review user sebelum lanjut.
-- Tunda skrip LLM, TTS, render karakter sebagai lapisan transparan terpisah, dan rig animasi hingga MVP stabil. PNG transparan untuk pose tetap bagian dari MVP.
+- Tunda otomatisasi pemetaan naskah ke beat, TTS, render karakter sebagai lapisan transparan terpisah, dan rig animasi hingga MVP stabil. PNG transparan untuk pose tetap bagian dari MVP.
 
 ## Fase 0 — Audit
 
@@ -61,4 +61,4 @@ Selesai ketika user dapat membuka klip, menata beat, melihat preview kasar, dan 
 
 ## Setelah MVP
 
-Jika user meminta kelanjutan, urutan yang disarankan adalah skrip beat dari transkrip whisper.cpp dan character bible dengan validasi serta retry, suara karakter lewat TTS atau rekaman dengan antarmuka yang dapat diganti, pemilihan momen dari volume, perubahan scene, atau kata kunci, lalu render karakter sebagai lapisan transparan terpisah.
+Jika user meminta kelanjutan, urutan yang disarankan adalah bantuan pemetaan beat dari naskah user dengan transkrip whisper.cpp dan character bible, termasuk validasi serta retry, suara karakter lewat TTS atau rekaman dengan antarmuka yang dapat diganti, pemilihan momen dari volume, perubahan scene, atau kata kunci, lalu render karakter sebagai lapisan transparan terpisah.
