@@ -23,6 +23,12 @@ Gunakan SVG sumber untuk preview Vue. Untuk FFmpeg, gunakan `resvg` agar PNG mem
 4. Gambar karakter di atas klip dan highlight. Pada `enter` dan `exit`, geser dari atau ke luar sisi terdekat berdasarkan anchor normal. Untuk `look_camera`, naikkan skala dari 1 ke 1,06 hingga pertengahan aksi lalu kembali ke 1, dengan mempertahankan anchor aktif. Saat efek bertumpuk, tentukan posisi `break_frame` sebelum menerapkan skala `look_camera` dan translasi masuk atau keluar.
 5. Letakkan caption naskah langsung di atas footage dengan kontras yang cukup. Saat narasi menyebut poin penting, munculkan aksen visual singkat yang menjelaskannya. Contohnya, isi satu dari empat bagian saat menyebut 25%, atau tandai objek asli saat frame ditahan. Sesuaikan anchor, ukuran, dan arah pandang Xish dengan subjek serta ruang kosong pada shot tersebut. Cek frame awal, tengah, dan akhir shot untuk menjaga wajah dan caption tetap terbaca.
 
+## Highlight dan logo
+
+Gunakan [balon SVG Xish](../assets/xish/highlight-bubble.svg) sebagai dasar anotasi. Bentuk telinga, kontur tinta plum, bidang putih, dan bayangan lavender mengikuti karakter. Sisipkan angka atau ilustrasi kecil pada badan balon. Contohnya, warnai satu dari empat tiket saat narasi menyebut 25%. Letakkan balon pada ruang yang ditunjuk Xish, lalu keluarkan saat perhatian kembali ke footage.
+
+Saat identitas penting untuk mengenali subjek, pakai logo dari aset proyek atau sumber resmi. Pertahankan bentuk, proporsi, dan warna logo. Untuk wordmark berwarna terang, tambahkan alas gelap di dalam balon. Tampilkan satu logo pada satu momen. Utamakan penyebutan pertama atau perubahan konteks seperti kemenangan tim. Periksa keterbacaan di ukuran ponsel dan hindari menutupi wajah, objek yang ditunjuk, serta caption.
+
 ## Preview editor
 
 Gunakan `<video>` untuk klip dan overlay SVG untuk Xish. Pada segmen bergerak, petakan `currentTime` ke waktu output melalui rentang sumber dan offset segmen. Saat freeze, tahan video pada waktu sumber yang sama dan gunakan jam preview untuk melanjutkan overlay hingga hold selesai. Saat seek, pilih segmen dari posisi output agar dua hold pada frame sumber yang sama tetap bisa dipratinjau secara terpisah.
