@@ -7,7 +7,7 @@ description: Rujukan kontrak timeline v1 dan penyutradaraan beat untuk Shorts Au
 
 Gunakan naskah yang ditulis user, satu klip sumber, dan karakter SVG Xish untuk membuat MP4 9:16. Naskah menjadi acuan utama untuk dialog, aksi, dan urutan beat.
 
-Tampilkan footage sepenuh layar 9:16. Sesuaikan posisi dan ukuran Xish dengan subjek di setiap adegan. Gunakan caption naskah sebagai teks utama.
+Untuk klip landscape, buat timeline baru dengan `clip.layout` bernilai `blur_landscape`. Isi kanvas dengan salinan footage yang diperbesar dan diburamkan. Tampilkan footage tajam di tengah dalam rasio landscape dengan zoom ringan. Saat fokus beralih ke footage, gantungkan Xish kecil terbalik dari tepi kanan atas. Kembalikan ke pose presenter saat ada interaksi atau komentar. Sesuaikan posisi dan ukuran Xish dengan subjek di setiap adegan. Gunakan caption naskah sebagai teks utama.
 
 ## Dari naskah ke timeline
 
