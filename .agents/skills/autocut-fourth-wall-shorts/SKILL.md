@@ -34,7 +34,7 @@ Selesai ketika semua pose dan varian menghasilkan PNG transparan serta permintaa
 
 ## Fase 3 — Renderer dasar
 
-Bangun filter graph FFmpeg dari hasil `Resolve`, tulis ke file, lalu jalankan dengan `-filter_complex_script`. Scale dan crop alas klip ke 9:16 serta pertahankan audio sumber. Terapkan `enter`, `exit`, `pose`, dan `say`. Pada `say`, gunakan RMS audio untuk menentukan pose mulut dan ambil caption dari `line`. Sediakan preview 540×960 dan final 1080×1920. Sertakan baris stderr terakhir saat FFmpeg gagal.
+Bangun filter graph FFmpeg dari hasil `Resolve`, tulis ke file, lalu jalankan dengan `-filter_complex_script`. Bangun layout sesuai timeline, termasuk landscape tajam di atas latar blur 9:16. Gunakan waktu sumber yang sama pada kedua lapisan serta pertahankan satu jalur audio sumber. Terapkan `enter`, `exit`, `pose`, dan `say`. Pada `say`, gunakan RMS audio untuk menentukan pose mulut dan ambil caption dari `line`. Sediakan preview 540×960 dan final 1080×1920. Sertakan baris stderr terakhir saat FFmpeg gagal.
 
 Selesai ketika contoh `enter` → `say` → `exit` menghasilkan MP4 yang bisa diputar pada kedua ukuran. Periksa sinkronisasi audio dan tepi karakter pada hasil render.
 

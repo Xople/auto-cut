@@ -40,6 +40,13 @@
         },
         "duration": {
           "$ref": "#/$defs/duration"
+        },
+        "layout": {
+          "enum": [
+            "cover",
+            "blur_landscape"
+          ],
+          "default": "cover"
         }
       },
       "required": [
@@ -164,6 +171,12 @@
               "type": "number",
               "exclusiveMinimum": 0,
               "maximum": 1
+            },
+            "orientation": {
+              "enum": [
+                "upright",
+                "inverted"
+              ]
             }
           },
           "required": [
@@ -198,6 +211,12 @@
               "type": "number",
               "exclusiveMinimum": 0,
               "maximum": 1
+            },
+            "orientation": {
+              "enum": [
+                "upright",
+                "inverted"
+              ]
             }
           },
           "required": [

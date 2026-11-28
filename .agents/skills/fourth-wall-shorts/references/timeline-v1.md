@@ -10,7 +10,7 @@
 | `clip.asset_id`, `clip.start`, `clip.duration` | ID aset video yang diimpor ke project dan interval trim sumber `[start, start + duration)`. Probe media saat aset tersedia untuk memeriksa stream video dan memastikan trim tercakup. |
 | `character.id`, `character.anchor`, `character.height` | Registry v1 menyediakan `xish`. `anchor` adalah posisi tengah bawah viewport pose saat diam. `height` adalah bagian dari tinggi kanvas yang dipakai viewport SVG, dengan rasio aspek SVG tetap. |
 
-Koordinat `x` dan `y` ternormalisasi dari 0 sampai 1, dengan titik (0, 0) di kiri atas. `character.anchor` diukur pada kanvas. `point.target` diukur pada gambar klip setelah crop 9:16, sebelum transformasi zoom atau inset.
+Koordinat `x` dan `y` ternormalisasi dari 0 sampai 1, dengan titik (0, 0) di kiri atas. `character.anchor` diukur pada kanvas. Layout `cover` berlaku ketika `clip.layout` tidak diisi. Untuk timeline baru dengan footage landscape, pilih `blur_landscape`. Pada `cover`, ukur `point.target` setelah crop 9:16 dan sebelum zoom. Pada `blur_landscape`, ukur target pada gambar landscape aktif sebelum zoom dan petakan ke lapisan tajam.
 
 ## Beat
 
@@ -18,16 +18,16 @@ Setiap beat punya `id` unik, `type`, dan `t`. `t` dihitung sejak awal trim sumbe
 
 | Tipe | Field tambahan | Perilaku |
 | --- | --- | --- |
-| `enter` | `duration`, opsional `pose`, `anchor`, `height` | Karakter muncul dari sisi kanvas dan bergerak ke anchor. Mulai siklus tampil dengan pose dasar `pose` atau `netral`. |
+| `enter` | `duration`, opsional `pose`, `anchor`, `height`, `orientation` | Karakter muncul dari sisi kanvas dan bergerak ke anchor. Mulai siklus tampil dengan pose dasar `pose` atau `netral`. |
 | `exit` | `duration` | Karakter bergerak keluar dan tersembunyi pada akhir interval. |
-| `pose` | `pose`, opsional `anchor`, `height` | Ganti pose dasar seketika. Pose bertahan sampai beat `pose` atau siklus tampil berikutnya. |
+| `pose` | `pose`, opsional `anchor`, `height`, `orientation` | Ganti pose dasar seketika. Pose bertahan sampai beat `pose` atau siklus tampil berikutnya. |
 | `say` | `duration`, `line`, opsional `logo_asset_id` | Tampilkan caption dari `line` dan pilih varian mulut dari RMS audio output. Pose aktif tetap mengikuti perubahan pose. |
 | `point` | `duration`, `target` | Pakai pose `nunjuk` sementara dan tampilkan highlight di target. |
 | `freeze` | `duration`, `zoom` opsional | Sisipkan waktu tahan frame dengan audio hening. `zoom` dari 1 sampai 2, dengan default 1. |
 | `look_camera` | `duration` | Pakai pose `menghadap_kamera` sementara dengan penekanan skala. |
 | `break_frame` | `duration` | Gerakkan Xish melintasi tepi layar dari atau ke luar kanvas dengan footage tetap penuh, lalu kembalikan ke penempatan aktif. |
 
-Pada setiap `enter`, gunakan penempatan dari `character` dengan override `anchor` dan `height` dari beat. Beat `pose` dapat mengganti salah satu atau kedua nilai itu pada waktu beat. Nilai yang tidak ditulis mengikuti penempatan aktif. Posisi dan ukuran baru bertahan sampai perubahan berikutnya.
+Pada setiap `enter`, gunakan penempatan dari `character` dengan override `anchor` dan `height` dari beat. Beat `pose` dapat mengganti salah satu atau kedua nilai itu pada waktu beat. Nilai yang tidak ditulis mengikuti penempatan aktif. Posisi dan ukuran baru bertahan sampai perubahan berikutnya. Pada `enter`, orientasi awal adalah `upright`. Set `orientation` ke `inverted` untuk memutar 180° dengan anchor di kaki. Beat `pose` mewarisi orientasi aktif jika field tersebut kosong. Contoh penempatan saat footage jadi fokus adalah `anchor: {x: 0.90, y: 0}, height: 0.15, orientation: inverted`. Untuk kembali, tetapkan `upright` beserta penempatan presenter.
 
 Jika `say.logo_asset_id` diisi, gunakan ID aset gambar logo yang sudah diimpor ke project. Saat media tersedia, validasi keberadaan dan tipe aset dengan menyertakan ID beat pada error. Tampilkan logo selama interval beat tersebut. Pilih hanya penggalan narasi yang memerlukan identifikasi visual.
 
