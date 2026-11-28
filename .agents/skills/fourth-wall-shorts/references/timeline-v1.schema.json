@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AutoCut Fourth Wall Shorts timeline v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "canvas": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "const": 1080
+        },
+        "height": {
+          "const": 1920
+        },
+        "fps": {
+          "enum": [
+            30,
+            60
+          ]
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "fps"
+      ],
+      "additionalProperties": false
+    },
+    "clip": {
+      "type": "object",
+      "properties": {
+        "asset_id": {
+          "$ref": "#/$defs/nonblank"
+        },
+        "start": {
+          "$ref": "#/$defs/time"
+        },
+        "duration": {
+          "$ref": "#/$defs/duration"
+        }
+      },
+      "required": [
+        "asset_id",
+        "start",
+        "duration"
+      ],
+      "additionalProperties": false
+    },
+    "character": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "const": "xish"
+        },
+        "anchor": {
+          "$ref": "#/$defs/point"
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "id",
+        "anchor",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/beat"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "canvas",
+    "clip",
+    "character",
+    "beats"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "nonblank": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "time": {
+      "type": "number",
+      "minimum": 0
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "point": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "additionalProperties": false
+    },
+    "pose": {
+      "enum": [
+        "netral",
+        "kaget",
+        "nunjuk",
+        "menghadap_kamera"
+      ]
+    },
+    "beat": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonblank"
+        },
+        "type": {
+          "type": "string"
+        },
+        "t": {
+          "$ref": "#/$defs/time"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "t"
+      ],
+      "oneOf": [
+        {
+          "properties": {
+            "type": {
+              "const": "enter"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            },
+            "pose": {
+              "$ref": "#/$defs/pose"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "exit"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "pose"
+            },
+            "pose": {
+              "$ref": "#/$defs/pose"
+            }
+          },
+          "required": [
+            "pose"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "say"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            },
+            "line": {
+              "$ref": "#/$defs/nonblank"
+            }
+          },
+          "required": [
+            "duration",
+            "line"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "point"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            },
+            "target": {
+              "$ref": "#/$defs/point"
+            }
+          },
+          "required": [
+            "duration",
+            "target"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "freeze"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            },
+            "zoom": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "look_camera"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        },
+        {
+          "properties": {
+            "type": {
+              "const": "break_frame"
+            },
+            "duration": {
+              "$ref": "#/$defs/duration"
+            }
+          },
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

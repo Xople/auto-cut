@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "clip": { "asset_id": "ganti-dengan-id-aset-video", "start": 2, "duration": 8 },
+  "character": { "id": "xish", "anchor": { "x": 0.76, "y": 0.94 }, "height": 0.42 },
+  "beats": [
+    { "id": "b1", "type": "enter", "t": 0.2, "duration": 0.4, "pose": "netral" },
+    { "id": "b2", "type": "say", "t": 0.8, "duration": 1.5, "line": "Tunggu. Lihat yang di pojok itu." },
+    { "id": "b3", "type": "point", "t": 2.4, "duration": 1.2, "target": { "x": 0.26, "y": 0.36 } },
+    { "id": "b4", "type": "freeze", "t": 3, "duration": 1.2, "zoom": 1.12 },
+    { "id": "b5", "type": "look_camera", "t": 3, "duration": 0.6 },
+    { "id": "b6", "type": "break_frame", "t": 4.4, "duration": 0.8 },
+    { "id": "b7", "type": "exit", "t": 7.4, "duration": 0.4 }
+  ]
+}
