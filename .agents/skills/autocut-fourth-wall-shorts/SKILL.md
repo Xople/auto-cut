@@ -43,7 +43,7 @@ Selesai ketika contoh `enter` → `say` → `exit` menghasilkan MP4 yang bisa di
 - `point` memakai pose tunjuk dan highlight sederhana pada titik target.
 - `freeze` menahan frame dengan zoom opsional. Gabungkan segmen dengan `concat` dan jaga sinkronisasi audio ketika klip berjalan kembali.
 - `look_camera` memakai pose `menghadap_kamera` dengan animasi skala ringan.
-- `break_frame` mengomposisikan karakter hingga melewati batas klip dan menutupi area di luarnya.
+- `break_frame` mengomposisikan karakter melintasi tepi kanvas sementara footage tetap penuh.
 
 Selesai ketika contoh `b1`–`b7` ter-render penuh dan audio tetap sinkron setelah freeze.
 
@@ -55,7 +55,7 @@ Selesai ketika timeline dapat disimpan dan dimuat lagi, serta kedua mode render 
 
 ## Fase 6 — Editor dan preview Vue 3
 
-Samakan tipe TypeScript dengan kontrak Go. Buat preview kasar dengan elemen `<video>` dan overlay SVG yang mengikuti `currentTime`. Hubungkan editor untuk menambah, menghapus, mengurutkan, dan mengubah `t`, pose, serta `line`. Sediakan tombol render preview dan final dengan indikator status.
+Samakan tipe TypeScript dengan kontrak Go. Buat preview kasar dengan elemen `<video>` dan overlay SVG yang mengikuti `currentTime`. Hubungkan editor untuk menambah, menghapus, mengurutkan, dan mengubah `t`, pose, posisi dan ukuran Xish, serta `line`. Sediakan tombol render preview dan final dengan indikator status.
 
 Selesai ketika user dapat membuka klip, menata beat, melihat preview kasar, dan merender MP4 dari editor tanpa menyunting JSON.
 
