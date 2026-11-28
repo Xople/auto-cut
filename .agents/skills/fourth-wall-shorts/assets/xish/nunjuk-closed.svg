@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1020" viewBox="0 0 800 1020" style="overflow:visible;user-select:none">
+  <defs>
+    <clipPath id="R0-xishBodyClip">
+      <path d="     M 326,468     L 454,468     L 476,510     C 492,542 515.8,602 521.6,660     C 525.6,706 512,732 504,762     L 494.4,914     C 510.4,922 512.4,948 496.4,948     L 418.4,948     L 404,738     Q 394,742 384,738     L 363.6,948     L 285.6,948     C 269.6,948 271.6,922 287.6,914     L 274,762     C 266,732 254.4,706 256.4,660     C 260.2,602 284,542 300,504     Z   " />
+    </clipPath>
+    <clipPath id="R0-xishHeadClip">
+      <path d="     M 296,498     C 214,474 188,412 194,352     C 198,322 206,302 212,286     C 174.335,218 145.05,142 165.05,84     C 181.05,44 227.24,58 260.525,106     C 296,154 322,204 348,236     Q 392,230 432,240     C 464,206 498,150 534,104     C 574.36,62 621.95,64 631.95,112     C 641.95,168 609.565,236 576,294     C 584,312 592,336 594,366     C 598,426 568,480 494,498     Q 395,536 296,498     Z   " />
+    </clipPath>
+    <linearGradient id="R0-headbandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14121d" />
+      <stop offset="50%" stop-color="#050508" />
+      <stop offset="100%" stop-color="#181523" />
+    </linearGradient>
+  </defs>
+  <g id="R0-XishRootRig" transform="translate(0, 0) rotate(-1.5, 390, 720)">
+    <g id="R0-UnifiedBodyAndLegs">
+      <path d="     M 326,468     L 454,468     L 476,510     C 492,542 515.8,602 521.6,660     C 525.6,706 512,732 504,762     L 494.4,914     C 510.4,922 512.4,948 496.4,948     L 418.4,948     L 404,738     Q 394,742 384,738     L 363.6,948     L 285.6,948     C 269.6,948 271.6,922 287.6,914     L 274,762     C 266,732 254.4,706 256.4,660     C 260.2,602 284,542 300,504     Z   " fill="#ffffff" stroke="none" />
+      <g clip-path="url(#R0-xishBodyClip)">
+        <path d="M 472,576 C 485.6,642 473.6,712 422,740 C 394,754 366,748 348,734" fill="none" stroke="#dfd8f5" stroke-width="26" stroke-linecap="round" />
+        <line x1="428" y1="694" x2="412" y2="710" stroke="#cec4ee" stroke-width="2.4" stroke-linecap="round" />
+        <line x1="438" y1="702" x2="422" y2="718" stroke="#cec4ee" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M 298,504 Q 395,542 478,510" fill="none" stroke="#cec4ee" stroke-width="16" stroke-linecap="round" />
+        <path d="M 380,742 L 359.6,948 L 281.6,948" fill="none" stroke="#dfd8f5" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 408,742 L 422.4,948 L 498.4,948" fill="none" stroke="#dfd8f5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 498,758 L 490.4,935" fill="none" stroke="#dfd8f5" stroke-width="14" stroke-linecap="round" />
+        <line x1="309.6" y1="934" x2="317.6" y2="942" stroke="#cec4ee" stroke-width="2.3" stroke-linecap="round" />
+        <line x1="320.6" y1="933" x2="328.6" y2="941" stroke="#cec4ee" stroke-width="2.3" stroke-linecap="round" />
+        <line x1="458.4" y1="933" x2="466.4" y2="941" stroke="#cec4ee" stroke-width="2.3" stroke-linecap="round" />
+        <line x1="469.4" y1="934" x2="477.4" y2="942" stroke="#cec4ee" stroke-width="2.3" stroke-linecap="round" />
+      </g>
+      <path d="     M 300,504     C 284,542 260.2,602 256.4,660     C 254.4,706 266,732 274,762     L 287.6,914     C 271.6,922 269.6,948 285.6,948     L 363.6,948     L 384,738     M 404,738     L 418.4,948     L 496.4,948     C 512.4,948 510.4,922 494.4,914     L 504,762     C 512,732 525.6,706 521.6,660     C 515.8,602 492,542 476,510   " fill="none" stroke="#262138" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 358,726 Q 394,746 432,722" fill="none" stroke="#262138" stroke-width="3.4" stroke-linecap="round" />
+      <path d="M 281.6,938 C 295.6,904 347.6,906 361.6,944" fill="none" stroke="#696182" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M 420.4,944 C 434.4,906 486.4,904 500.4,938" fill="none" stroke="#696182" stroke-width="3.2" stroke-linecap="round" />
+    </g>
+    <g id="R0-ViewerLeftArmGroup" transform="translate(0, 0) rotate(2, 312, 530)">
+      <defs>
+        <clipPath id="R0-xishArmRClipV26">
+          <path d="M 346,512                    C 318,494 298,504 282,516                    C 242,542 206,584 196,626                    C 188,658 208,684 252,684                    L 272,626                    C 286,596 318,578 346,568                    Z" />
+        </clipPath>
+      </defs>
+      <circle cx="312" cy="530" r="36" fill="#ffffff" />
+      <path d="M 346,512                C 318,494 298,504 282,516                C 242,542 206,584 196,626                C 188,658 208,684 252,684                L 272,626                C 286,596 318,578 346,568                Z" fill="#ffffff" stroke="none" />
+      <g clip-path="url(#R0-xishArmRClipV26)">
+        <path d="M 200,630 C 196,662 218,680 254,680" fill="none" stroke="#dfd8f5" stroke-width="18" stroke-linecap="round" />
+        <path d="M 290,558 C 280,586 272,608 266,628" fill="none" stroke="#dfd8f5" stroke-width="10" stroke-linecap="round" />
+      </g>
+      <path d="M 322,498                C 304,500 292,508 282,516                C 242,542 206,584 196,626                C 188,658 208,684 252,684" fill="none" stroke="#262138" stroke-width="3.8" stroke-linecap="round" />
+      <path d="M 304,552 C 292,578 280,604 272,628" fill="none" stroke="#5a5275" stroke-width="3.2" stroke-linecap="round" />
+      <g transform="rotate(0, 228, 636)">
+        <circle cx="234" cy="642" r="28" fill="#ffffff" />
+        <path d="M 202,626 C 218,596 254,600 272,626" fill="none" stroke="#5a5275" stroke-width="3.0" stroke-linecap="round" />
+        <g transform="rotate(0, 258, 646)">
+          <g transform="">
+            <defs>
+              <clipPath id="R0-hipFistClipV26">
+                <path d="       M 244,616       C 252,604 270,602 280,614       C 290,622 292,638 286,652       C 288,666 282,680 270,686       C 258,692 246,686 244,674       C 232,670 228,658 234,648       C 224,640 226,624 238,618       Z     " />
+              </clipPath>
+            </defs>
+            <path d="       M 244,616       C 252,604 270,602 280,614       C 290,622 292,638 286,652       C 288,666 282,680 270,686       C 258,692 246,686 244,674       C 232,670 228,658 234,648       C 224,640 226,624 238,618       Z     " fill="#ffffff" stroke="none" />
+            <g clip-path="url(#R0-hipFistClipV26)">
+              <path d="M 230,636 C 234,664 248,684 276,684" fill="none" stroke="#dfd8f5" stroke-width="14" stroke-linecap="round" />
+              <path d="M 274,616 C 284,634 284,660 272,680" fill="none" stroke="#ece8fa" stroke-width="10" stroke-linecap="round" />
+            </g>
+            <path d="       M 244,616       C 252,604 270,602 280,614       C 290,622 292,638 286,652       C 288,666 282,680 270,686       C 258,692 246,686 244,674       C 232,670 228,658 234,648       C 224,640 226,624 238,618       Z     " fill="none" stroke="#262138" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M 256,612 C 266,608 278,616 276,628 C 274,636 262,636 256,628" fill="none" stroke="#5a5275" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M 236,626 C 250,620 268,624 282,634" fill="none" stroke="#5a5275" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M 234,648 C 248,640 268,642 284,652" fill="none" stroke="#5a5275" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M 244,672 C 256,662 272,662 282,670" fill="none" stroke="#5a5275" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M 278,628 C 284,644 282,664 272,678" fill="none" stroke="#5a5275" stroke-width="2.4" stroke-linecap="round" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <path d="M 302,504 C 330,500 364,500 392,504 L 392,596 L 284,596 C 288,564 294,530 302,504 Z" fill="#ffffff" stroke="none" />
+    <path d="M 294,550 C 280,584 260.2,616 256.4,660" fill="none" stroke="#262138" stroke-width="3.8" stroke-linecap="round" />
+    <g id="XishCueArm" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M458 512 Q478 508 494 538 L528 590 Q533 599 542 593 L591 558 Q598 553 601 545 Q604 535 616 530 L632 527 L675 508 Q687 503 691 510 Q695 517 683 523 L649 541 Q657 541 660 548 Q662 556 654 560 Q658 569 648 574 Q649 584 635 587 Q624 590 613 584 L556 629 Q529 652 508 637 Q495 629 487 614 L451 550" fill="#fff" stroke="#272333" stroke-width="6" />
+      <path d="M501 613 Q522 641 545 626 L603 583" fill="none" stroke="#dcd6ef" stroke-width="9" />
+      <path d="M649 541 Q638 539 635 547 M654 560 Q644 553 638 559 M648 574 Q639 568 633 573 M608 549 Q619 543 626 550 Q629 559 620 564" fill="none" stroke="#423e50" stroke-width="2.9" />
+    </g>
+    <g id="R0-UnifiedHeadGroup" transform="translate(0, 0) rotate(0, 395, 498)">
+      <path d="     M 296,498     C 214,474 188,412 194,352     C 198,322 206,302 212,286     C 174.335,218 145.05,142 165.05,84     C 181.05,44 227.24,58 260.525,106     C 296,154 322,204 348,236     Q 392,230 432,240     C 464,206 498,150 534,104     C 574.36,62 621.95,64 631.95,112     C 641.95,168 609.565,236 576,294     C 584,312 592,336 594,366     C 598,426 568,480 494,498     Q 395,536 296,498     Z   " fill="#ffffff" stroke="none" />
+      <g clip-path="url(#R0-xishHeadClip)">
+        <path d="M 185.05,76 C 229.7875,112 281.62,180 342,238" fill="none" stroke="#dfd8f5" stroke-width="22" stroke-linecap="round" />
+        <path d="M 621.95,96 C 643.95,146 610.3725,232 574,296" fill="none" stroke="#dfd8f5" stroke-width="24" stroke-linecap="round" />
+        <path d="M 576,304 C 594,386 566,466 490,498 C 440,524 380,528 330,510" fill="none" stroke="#dfd8f5" stroke-width="24" stroke-linecap="round" />
+        <line x1="538" y1="342" x2="526" y2="354" stroke="#cec4ee" stroke-width="2.5" stroke-linecap="round" />
+        <line x1="548" y1="348" x2="536" y2="360" stroke="#cec4ee" stroke-width="2.5" stroke-linecap="round" />
+      </g>
+      <path d="     M 296,498     C 214,474 188,412 194,352     C 198,322 206,302 212,286     C 174.335,218 145.05,142 165.05,84     C 181.05,44 227.24,58 260.525,106     C 296,154 322,204 348,236     Q 392,230 432,240     C 464,206 498,150 534,104     C 574.36,62 621.95,64 631.95,112     C 641.95,168 609.565,236 576,294     C 584,312 592,336 594,366     C 598,426 568,480 494,498     Q 395,536 296,498     Z   " fill="none" stroke="#262138" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+      <g transform="translate(0, 0)">
+        <path d="M 206,296                  C 312,336 472,338 580,303                  L 577,320                  C 470,354 312,352 209,313                  Z" fill="url(#R0-headbandGrad)" stroke="#0f0d17" stroke-width="3.0" stroke-linejoin="round" />
+        <path d="M 209,300 C 312,339 472,341 578,306" fill="none" stroke="#4a4466" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M 211,310 C 312,349 470,351 575,317" fill="none" stroke="#2b263d" stroke-width="1.5" stroke-linecap="round" />
+      </g>
+      <g id="R0-FacialFeatures" transform="translate(1.6, 0)">
+        <g transform="translate(330, 374)">
+          <path d="M -23,-7.4                       L 23,-5.4                       C 25,13 13,22 0,22                       C -14,22 -25,13 -23,-7.4 Z" fill="#08080c" />
+        </g>
+        <g transform="translate(444, 380)">
+          <ellipse cx="0" cy="0" rx="10" ry="8.16" fill="#08080c" />
+        </g>
+        <path d="M 338,450 C 358,473.2 394,473.2 412,446" fill="none" stroke="#262138" stroke-width="4.0" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+</svg>
