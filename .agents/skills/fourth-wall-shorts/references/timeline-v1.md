@@ -21,13 +21,15 @@ Setiap beat punya `id` unik, `type`, dan `t`. `t` dihitung sejak awal trim sumbe
 | `enter` | `duration`, opsional `pose`, `anchor`, `height` | Karakter muncul dari sisi kanvas dan bergerak ke anchor. Mulai siklus tampil dengan pose dasar `pose` atau `netral`. |
 | `exit` | `duration` | Karakter bergerak keluar dan tersembunyi pada akhir interval. |
 | `pose` | `pose`, opsional `anchor`, `height` | Ganti pose dasar seketika. Pose bertahan sampai beat `pose` atau siklus tampil berikutnya. |
-| `say` | `duration`, `line` | Tampilkan caption dari `line` dan pilih varian mulut dari RMS audio output. Pose aktif tetap mengikuti perubahan pose. |
+| `say` | `duration`, `line`, opsional `logo_asset_id` | Tampilkan caption dari `line` dan pilih varian mulut dari RMS audio output. Pose aktif tetap mengikuti perubahan pose. |
 | `point` | `duration`, `target` | Pakai pose `nunjuk` sementara dan tampilkan highlight di target. |
 | `freeze` | `duration`, `zoom` opsional | Sisipkan waktu tahan frame dengan audio hening. `zoom` dari 1 sampai 2, dengan default 1. |
 | `look_camera` | `duration` | Pakai pose `menghadap_kamera` sementara dengan penekanan skala. |
 | `break_frame` | `duration` | Gerakkan Xish melintasi tepi layar dari atau ke luar kanvas dengan footage tetap penuh, lalu kembalikan ke penempatan aktif. |
 
 Pada setiap `enter`, gunakan penempatan dari `character` dengan override `anchor` dan `height` dari beat. Beat `pose` dapat mengganti salah satu atau kedua nilai itu pada waktu beat. Nilai yang tidak ditulis mengikuti penempatan aktif. Posisi dan ukuran baru bertahan sampai perubahan berikutnya.
+
+Jika `say.logo_asset_id` diisi, gunakan ID aset gambar logo yang sudah diimpor ke project. Saat media tersedia, validasi keberadaan dan tipe aset dengan menyertakan ID beat pada error. Tampilkan logo selama interval beat tersebut. Pilih hanya penggalan narasi yang memerlukan identifikasi visual.
 
 ## Validasi dan Resolve
 

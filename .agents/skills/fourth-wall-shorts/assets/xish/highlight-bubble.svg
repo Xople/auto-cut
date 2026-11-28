@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215">
+  <title>Balon anotasi Xish</title>
+  <defs>
+    <path id="bubble" d="M59 51 Q55 38 56 16 Q58 5 66 11 L95 45 L110 44 Q119 17 131 9 Q142 3 140 18 L137 43 Q355 34 509 45 Q543 48 548 77 Q555 119 543 161 Q538 181 505 184 Q296 194 97 185 L47 200 Q40 202 44 194 L52 179 Q23 175 17 152 Q8 116 16 83 Q22 55 59 51Z"/>
+  </defs>
+  <use href="#bubble" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bubble" transform="translate(1 6)" fill="#b6a9d0" stroke="#302b3c" stroke-width="5" stroke-linejoin="round"/>
+  <use href="#bubble" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#bubble" fill="#fffefb" stroke="#272333" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M65 20 L82 43 M130 18 L122 39" fill="none" stroke="#ded7ec" stroke-width="5" stroke-linecap="round"/>
+  <path d="M493 58 q12 0 23 2 M513 71 l12 2" fill="none" stroke="#d7cfe7" stroke-width="4" stroke-linecap="round"/>
+</svg>

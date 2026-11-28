@@ -214,6 +214,9 @@
             },
             "line": {
               "$ref": "#/$defs/nonblank"
+            },
+            "logo_asset_id": {
+              "$ref": "#/$defs/nonblank"
             }
           },
           "required": [

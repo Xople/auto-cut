@@ -15,6 +15,8 @@ Tampilkan footage sepenuh layar 9:16. Sesuaikan posisi dan ukuran Xish dengan su
 2. Pertahankan urutan dialog dan aksi. Tempatkan `t` pada momen sumber yang dirujuk naskah dan periksa hasil timing di waktu output setelah freeze. Jika naskah memberi cue yang ambigu dan pilihan timing atau aksi bisa mengubah maksudnya, minta klarifikasi sebelum menetapkan beat.
 3. Gunakan dialog tambahan atau revisi hanya ketika diminta user. Untuk proyek yang belum memiliki naskah, minta naskahnya sebelum menyusun timeline produksi.
 
+Pilih penyebutan tim, game, turnamen, atau organisasi yang terbantu oleh logo. Utamakan perkenalan atau momen penting, seperti pengumuman juara. Jika logo sudah jelas di footage atau entitas baru saja dikenalkan, lanjutkan dengan footage dan caption. Gunakan identitas asli pada balon highlight bergaya Xish.
+
 ## Referensi teknis
 
 - Baca [aturan timeline dan beat](references/timeline-v1.md) saat menulis atau memvalidasi beat, membuat fixture, atau mengimplementasikan Go dan TypeScript. [JSON Schema](references/timeline-v1.schema.json) menetapkan bentuk data. Validasi lintas beat, media, dan waktu mengikuti aturan timeline.
