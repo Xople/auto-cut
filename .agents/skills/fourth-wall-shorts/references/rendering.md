@@ -16,10 +16,10 @@ Gunakan SVG sumber untuk preview Vue. Untuk FFmpeg, gunakan `resvg` agar PNG mem
 ## Lapisan dan efek
 
 1. Gambar latar, lalu klip dengan zoom hold jika ada. Zoom mempertahankan pusat gambar dan berhenti saat hold selesai.
-2. Untuk `break_frame`, tampilkan klip pada 80% lebar dan tinggi kanvas, rata atas dan di tengah secara horizontal, dengan area sisanya berwarna gelap `#111111`. Pertahankan clip mask untuk gambar klip. Pusatkan viewport karakter di tengah batas bawah klip pada `(0.5, 0.8)`, dengan tinggi maksimal 40% kanvas selama aksi, sehingga karakter menimpa kedua sisi batas. Selesai aksi, pulihkan ukuran klip dan anchor biasa.
+2. Untuk `break_frame`, geser Xish melewati tepi kanvas terdekat hingga sebagian tubuh keluar layar, lalu kembali ke penempatan aktif. Footage mengisi kanvas sepanjang beat.
 3. Gambar highlight `point` pada titik yang mengikuti zoom dan posisi klip. Sembunyikan highlight saat zoom menempatkan target di luar area klip yang terlihat. Gunakan arah pose tunjuk ke sisi target dengan pencerminan horizontal bila perlu.
 4. Gambar karakter di atas klip dan highlight. Pada `enter` dan `exit`, geser dari atau ke luar sisi terdekat berdasarkan anchor normal. Untuk `look_camera`, naikkan skala dari 1 ke 1,06 hingga pertengahan aksi lalu kembali ke 1, dengan mempertahankan anchor aktif. Saat efek bertumpuk, tentukan posisi `break_frame` sebelum menerapkan skala `look_camera` dan translasi masuk atau keluar.
-5. Gambar caption di atas komposisi dengan safe area Shorts. Pertahankan teks, target, dan posisi karakter dalam koordinat ternormalisasi pada kedua mode render.
+5. Letakkan caption naskah langsung di atas footage dengan kontras yang cukup. Lewatkan judul besar, kartu poin, dan panel statistik. Jika naskah merujuk angka secara visual, tampilkan sebagai keterangan singkat berukuran caption.
 
 ## Preview editor
 

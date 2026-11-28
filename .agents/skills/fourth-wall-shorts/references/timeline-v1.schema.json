@@ -156,6 +156,14 @@
             },
             "pose": {
               "$ref": "#/$defs/pose"
+            },
+            "anchor": {
+              "$ref": "#/$defs/point"
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
             }
           },
           "required": [
@@ -182,6 +190,14 @@
             },
             "pose": {
               "$ref": "#/$defs/pose"
+            },
+            "anchor": {
+              "$ref": "#/$defs/point"
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
             }
           },
           "required": [

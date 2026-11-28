@@ -18,14 +18,16 @@ Setiap beat punya `id` unik, `type`, dan `t`. `t` dihitung sejak awal trim sumbe
 
 | Tipe | Field tambahan | Perilaku |
 | --- | --- | --- |
-| `enter` | `duration`, `pose` opsional | Karakter muncul dari sisi kanvas dan bergerak ke anchor. Mulai siklus tampil dengan pose dasar `pose` atau `netral`. |
+| `enter` | `duration`, opsional `pose`, `anchor`, `height` | Karakter muncul dari sisi kanvas dan bergerak ke anchor. Mulai siklus tampil dengan pose dasar `pose` atau `netral`. |
 | `exit` | `duration` | Karakter bergerak keluar dan tersembunyi pada akhir interval. |
-| `pose` | `pose` | Ganti pose dasar seketika. Pose bertahan sampai beat `pose` atau siklus tampil berikutnya. |
+| `pose` | `pose`, opsional `anchor`, `height` | Ganti pose dasar seketika. Pose bertahan sampai beat `pose` atau siklus tampil berikutnya. |
 | `say` | `duration`, `line` | Tampilkan caption dari `line` dan pilih varian mulut dari RMS audio output. Pose aktif tetap mengikuti perubahan pose. |
 | `point` | `duration`, `target` | Pakai pose `nunjuk` sementara dan tampilkan highlight di target. |
 | `freeze` | `duration`, `zoom` opsional | Sisipkan waktu tahan frame dengan audio hening. `zoom` dari 1 sampai 2, dengan default 1. |
 | `look_camera` | `duration` | Pakai pose `menghadap_kamera` sementara dengan penekanan skala. |
-| `break_frame` | `duration` | Perkecil area klip untuk membuka ruang di kanvas. Geser karakter hingga menyeberangi tepi klip. |
+| `break_frame` | `duration` | Gerakkan Xish melintasi tepi layar dari atau ke luar kanvas dengan footage tetap penuh, lalu kembalikan ke penempatan aktif. |
+
+Pada setiap `enter`, gunakan penempatan dari `character` dengan override `anchor` dan `height` dari beat. Beat `pose` dapat mengganti salah satu atau kedua nilai itu pada waktu beat. Nilai yang tidak ditulis mengikuti penempatan aktif. Posisi dan ukuran baru bertahan sampai perubahan berikutnya.
 
 ## Validasi dan Resolve
 
