@@ -5,9 +5,15 @@ description: Rujukan kontrak timeline v1 dan penyutradaraan beat untuk Shorts Au
 
 # Konvensi Fourth Wall Shorts
 
-Gunakan naskah yang ditulis user, satu klip sumber, dan karakter SVG Xish untuk membuat MP4 9:16. Naskah menjadi acuan utama untuk dialog, aksi, dan urutan beat.
+Gunakan naskah yang ditulis user, satu klip sumber, dan karakter SVG Xish untuk membuat MP4 9:16. Setel timeline baru ke 60 fps dan sertakan cover JPG vertikal di folder ekspor bersama MP4 final. Naskah menjadi acuan utama untuk dialog, aksi, dan urutan beat.
 
 Untuk klip landscape, buat timeline baru dengan `clip.layout` bernilai `blur_landscape`. Isi kanvas dengan salinan footage yang diperbesar dan diburamkan. Tampilkan footage tajam di tengah-atas (`y = 456..1368` pada `1080×1920`) dengan skala layer `1,5×` dan zoom internal `1×` (jendela tajam `1080×912`), sehingga menyisakan ruang aman di bawahnya untuk subtitle di atas area UI platform. Saat fokus beralih ke footage, posisikan Xish setengah badan ukuran presenter (`height ≈ 0.30`), tegak miring serong kanan (`≈ −22°`), menempel dalam di pojok kiri bawah jendela footage (`anchor.x ≈ 0.08`) dengan bagian pinggang ke bawah terpotong rapi pada garis bawah footage. Kembalikan ke pose presenter secara mulus (tween posisi, sudut, dan batas potong `≈ 0,28–0,30 detik`) saat ada interaksi atau balon penjelasan, tanpa patahan satu frame. Potong langsung ke shot berikutnya alih-alih menyisipkan `freeze` yang membuat jeda hening, kecuali bila naskah secara eksplisit meminta tahan frame dramatis. Gunakan caption naskah sebagai teks utama dengan font default `JetBrains Mono` di dalam batas safe zone TikTok, YouTube Shorts, dan Instagram Reels.
+
+## Hook dan cover
+
+Buka dari frame pertama dengan pertanyaan, konsekuensi, atau kejutan paling kuat yang benar-benar dijawab oleh naskah. Tunjukkan objeknya agar pembuka terbaca juga saat suara mati. Bila kalimat pertama sudah kuat, pakai langsung. Untuk pembuka dari bagian lain rekaman, pilih kutipan pendek yang utuh maknanya, lalu potong langsung ke awal cerita. Hitung ulang waktu subtitle dan aksi Xish dari sambungan itu.
+
+Ambil satu gagasan dari hook untuk cover. Gunakan objek yang mudah dikenali, judul pendek dengan kontras tinggi, dan ekspresi Xish yang mendukungnya. Cek judul serta objek pada ukuran thumbnail ponsel. [Spesifikasi ekspor](references/rendering.md#ekspor-final-dan-cover)
 
 ## Dari naskah ke timeline
 

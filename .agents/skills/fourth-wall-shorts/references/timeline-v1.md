@@ -6,7 +6,7 @@
 
 | Field | Arti |
 | --- | --- |
-| `canvas.width`, `canvas.height`, `canvas.fps` | Kanvas acuan 1080×1920 dengan FPS 30 atau 60. Preview memakai koordinat dan FPS yang sama. |
+| `canvas.width`, `canvas.height`, `canvas.fps` | Kanvas acuan 1080×1920. Isi 60 fps saat membuat timeline baru. Nilai eksplisit 30 atau 60 fps tetap berlaku saat membuka timeline. Preview memakai koordinat dan FPS yang sama. |
 | `clip.asset_id`, `clip.start`, `clip.duration` | ID aset video yang diimpor ke project dan interval trim sumber `[start, start + duration)`. Probe media saat aset tersedia untuk memeriksa stream video dan memastikan trim tercakup. |
 | `character.id`, `character.anchor`, `character.height` | Registry v1 menyediakan `xish`. `anchor` adalah posisi tengah bawah viewport pose saat diam. `height` adalah bagian dari tinggi kanvas yang dipakai viewport SVG, dengan rasio aspek SVG tetap. |
 
@@ -43,7 +43,7 @@ Jika `say.logo_asset_id` diisi, gunakan ID aset gambar logo yang sudah diimpor k
 
 ## Contoh b1–b7
 
-Gunakan [fixture b1–b7](b1-b7.json) dengan aset yang panjangnya minimal 10 detik. Trim mengambil detik 2 sampai 10 pada aset. Durasi hasil 9,2 detik atau 276 frame pada 30 FPS.
+Gunakan [fixture b1–b7](b1-b7.json) dengan aset yang panjangnya minimal 10 detik. Trim mengambil detik 2 sampai 10 pada aset. Durasi hasil 9,2 detik atau 552 frame pada 60 fps.
 
 | Beat | Aksi | Interval output dalam detik |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ Gunakan [fixture b1–b7](b1-b7.json) dengan aset yang panjangnya minimal 10 det
 | b6 | Melewati bingkai | [5,6 – 6,4) |
 | b7 | Keluar | [8,6 – 9,0) |
 
-Segmen output dalam frame adalah `[0, 90)` dari frame trim `[0, 90)`, `[90, 126)` menahan frame trim 90, dan `[126, 276)` dari frame trim `[90, 240)`. Jika disisipi freeze tambahan 0,4 detik tepat setelah b4 pada `t=3`, kedua hold berdurasi 36 dan 12 frame, b5 mulai pada frame 138, dan panjang hasil menjadi 288 frame. Gunakan kasus kedua untuk menguji urutan pada timestamp yang sama. Uji beat `pose` secara terpisah, karena b1 di contoh ini menyetel pose dasar lewat field `pose`.
+Segmen output dalam frame adalah `[0, 180)` dari frame trim `[0, 180)`, `[180, 252)` menahan frame trim 180, dan `[252, 552)` dari frame trim `[180, 480)`. Jika disisipi freeze tambahan 0,4 detik tepat setelah b4 pada `t=3`, kedua hold berdurasi 72 dan 24 frame, b5 mulai pada frame 276, dan panjang hasil menjadi 576 frame. Gunakan kasus kedua untuk menguji urutan pada timestamp yang sama. Uji beat `pose` secara terpisah, karena b1 di contoh ini menyetel pose dasar lewat field `pose`.
