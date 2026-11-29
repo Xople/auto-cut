@@ -15,6 +15,10 @@ Buka dari frame pertama dengan pertanyaan, konsekuensi, atau kejutan paling kuat
 
 Ambil satu gagasan dari hook untuk cover. Gunakan objek yang mudah dikenali, judul pendek dengan kontras tinggi, dan ekspresi Xish yang mendukungnya. Cek judul serta objek pada ukuran thumbnail ponsel. [Spesifikasi ekspor](references/rendering.md#ekspor-final-dan-cover)
 
+## Musik dan perpindahan scene
+
+Gunakan [Night Light](assets/audio/night-light.ogg), instrumental lo-fi santai, sebagai BGM default. Jaga narasi di depan. Pada setiap cut editorial ke shot atau adegan baru, termasuk dari hook ke cerita, bunyikan [klik transisi](assets/audio/scene-click.flac) satu kali pada gain linear 0,5. Pergantian subtitle dan gerakan Xish dalam shot yang sama tetap mengalir tanpa klik tambahan. [Panduan mixing](references/rendering.md#mix-narasi-musik-dan-klik)
+
 ## Dari naskah ke timeline
 
 1. Baca naskah bersama klip sumber. Petakan dialog Xish ke `say.line` dengan kata-kata asli dari naskah (pecah ke potongan pendek 1–2 baris agar selalu muat di safe zone), lalu terjemahkan arahan aksi ke beat seperti `point`, `look_camera`, atau `break_frame`. Hindari `freeze` yang memutus ritme kecuali diminta secara eksplisit; langsung potong antar-shot agar tempo tetap rapat.
