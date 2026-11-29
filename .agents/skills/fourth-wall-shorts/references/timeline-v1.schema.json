@@ -16,6 +16,7 @@
           "const": 1920
         },
         "fps": {
+          "default": 60,
           "enum": [
             30,
             60

@@ -15,6 +15,12 @@ Gunakan SVG sumber untuk preview Vue. Untuk FFmpeg, gunakan `resvg` agar PNG mem
 - Untuk `say`, ukur RMS dari satu jendela audio per frame output sebelum encode AAC. Ukur dari sampel setiap kanal dengan skala penuh 1. Gunakan `open` saat RMS setara atau lebih tinggi dari −35 dBFS, selain itu gunakan `closed`. Hening selama freeze menggunakan `closed`. Tampilkan `line` sebagai subtitle dengan **font default `JetBrains Mono`** (`jetbrains-mono-700.ttf` dari bundle font AutoCut), ukuran `~35–36 px` pada 1080×1920, kontras tinggi (isi putih + stroke gelap + bayangan lembut). Escape isi caption untuk format yang dipakai FFmpeg.
 - Gunakan `-filter_complex_script` dengan filter graph yang ditulis ke file. Saat FFmpeg gagal, kembalikan baris terakhir stderr yang berisi teks. Verifikasi durasi, resolusi, serta stream output dengan `ffprobe`.
 
+## Ekspor final dan cover
+
+Render gerak Xish, teks, dan transisi pada cadence timeline sejak komposisi. Dengan default 60 fps CFR, hitung posisi per 1/60 detik dan pertahankan tempo asli rekaman serta footage arsip. Periksa frame rate stream video utama, durasi audio, dan sambungan hook ke narasi.
+
+Ekspor pasangan `<nama>.mp4` dan `<nama>-Cover.jpg` (1080×1920, sRGB) dalam direktori yang sama. Jaga judul dan objek utama cover di bagian tengah agar tetap terbaca saat thumbnail diperkecil atau dipotong. Untuk pemutar lokal yang mendukung poster MP4, JPEG yang sama dapat disematkan sebagai `attached_pic` dengan video utama sebagai stream default.
+
 ## Safe Zone Platform (TikTok, YouTube Shorts, Instagram Reels)
 
 Pada kanvas acuan `1080×1920`, semua teks subtitle dan elemen informasi penting (termasuk balon highlight) wajib menghormati batas toleransi gabungan tiga platform:

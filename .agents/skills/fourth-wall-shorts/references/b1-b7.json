@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "canvas": { "width": 1080, "height": 1920, "fps": 60 },
   "clip": { "asset_id": "ganti-dengan-id-aset-video", "start": 2, "duration": 8 },
   "character": { "id": "xish", "anchor": { "x": 0.76, "y": 0.94 }, "height": 0.42 },
   "beats": [
