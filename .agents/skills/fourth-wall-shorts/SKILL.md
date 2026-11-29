@@ -13,7 +13,11 @@ Untuk klip landscape, buat timeline baru dengan `clip.layout` bernilai `blur_lan
 
 Buka dari frame pertama dengan pertanyaan, konsekuensi, atau kejutan paling kuat yang benar-benar dijawab oleh naskah. Tunjukkan objeknya agar pembuka terbaca juga saat suara mati. Bila kalimat pertama sudah kuat, pakai langsung. Untuk pembuka dari bagian lain rekaman, pilih kutipan pendek yang utuh maknanya, lalu potong langsung ke awal cerita. Hitung ulang waktu subtitle dan aksi Xish dari sambungan itu.
 
-Ambil satu gagasan dari hook untuk cover. Gunakan objek yang mudah dikenali, judul pendek dengan kontras tinggi, dan ekspresi Xish yang mendukungnya. Cek judul serta objek pada ukuran thumbnail ponsel. [Spesifikasi ekspor](references/rendering.md#ekspor-final-dan-cover)
+Pilih satu detail visual yang menjawab hook. Pada cover Doom, perangkat kecil yang menjalankan game memberi arti konkret pada pertanyaan “semua benda?”. Untuk cerita tentang animasi Cuphead, satu pose yang beralih dari sketsa pensil ke tinta dan warna menjelaskan tekniknya. Pilih detail lain untuk cerita lain.
+
+Susun thumbnail agar subjek, pertanyaan, dan bukti visual terbaca berurutan. Ambil warna dan bentuk huruf dari dunia subjek. Sisakan ruang di sekitar wajah dan kata penting. Tempatkan Xish menghadap detail yang ia tanggapi. Pakai aset asli untuk logo atau tangkapan layar yang berfungsi sebagai bukti. Ilustrasi editorial boleh memperagakan ide dari naskah.
+
+Periksa hasil pada lebar 180–270 piksel. Tutupi judul sejenak: apakah gambar masih memberi petunjuk spesifik tentang cerita? Baca kembali setiap kata, periksa wajah, tangan, identitas Xish dan tepi crop. Jika bukti tenggelam, perbesar atau ganti gambar utama sebelum menambah ornamen. [Spesifikasi ekspor](references/rendering.md#ekspor-final-dan-cover)
 
 ## Musik dan perpindahan scene
 
