@@ -21,7 +21,7 @@ Periksa hasil pada lebar 180–270 piksel. Tutupi judul sejenak: apakah gambar m
 
 ## Musik dan perpindahan scene
 
-Gunakan [Night Light](assets/audio/night-light.ogg), instrumental lo-fi santai, sebagai BGM default. Jaga narasi di depan. Pada setiap cut editorial ke shot atau adegan baru, termasuk dari hook ke cerita, bunyikan [klik transisi](assets/audio/scene-click.flac) satu kali pada gain linear 0,5. Pergantian subtitle dan gerakan Xish dalam shot yang sama tetap mengalir tanpa klik tambahan. [Panduan mixing](references/rendering.md#mix-narasi-musik-dan-klik)
+Gunakan [Night Light](assets/audio/night-light.ogg), instrumental lo-fi santai, sebagai BGM default. Untuk suasana ceria dan ringan, tersedia pilihan *Boba Date* oleh Stream Café. Ambil dari `D:/Videos/TxShd/Music/stream-cafe-boba-date.m4a` atau cache DropLoad `storage/downloads/materials/bgm/stream-cafe-boba-date.m4a`. Ukur level lagu yang dipilih dan sesuaikan gain dengan narasi. Jaga narasi di depan. Pada setiap cut editorial ke shot atau adegan baru, termasuk dari hook ke cerita, bunyikan [klik transisi](assets/audio/scene-click.flac) satu kali pada gain linear 0,5. Pergantian subtitle dan gerakan Xish dalam shot yang sama tetap mengalir tanpa klik tambahan. [Panduan mixing](references/rendering.md#mix-narasi-musik-dan-klik)
 
 ## Dari naskah ke timeline
 
