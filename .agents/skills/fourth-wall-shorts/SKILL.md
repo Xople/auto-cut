@@ -21,7 +21,7 @@ Periksa hasil pada lebar 180–270 piksel. Tutupi judul sejenak: apakah gambar m
 
 ## Musik dan perpindahan scene
 
-Gunakan [Night Light](assets/audio/night-light.ogg), instrumental lo-fi santai, sebagai BGM default. Untuk suasana ceria dan ringan, tersedia pilihan *Boba Date* oleh Stream Café. Ambil dari `D:/Videos/TxShd/Music/stream-cafe-boba-date.m4a` atau cache DropLoad `storage/downloads/materials/bgm/stream-cafe-boba-date.m4a`. Ukur level lagu yang dipilih dan sesuaikan gain dengan narasi. Jaga narasi di depan. Pada setiap cut editorial ke shot atau adegan baru, termasuk dari hook ke cerita, bunyikan [klik transisi](assets/audio/scene-click.flac) satu kali pada gain linear 0,5. Pergantian subtitle dan gerakan Xish dalam shot yang sama tetap mengalir tanpa klik tambahan. [Panduan mixing](references/rendering.md#mix-narasi-musik-dan-klik)
+Ikuti pilihan musik eksplisit dari user untuk ekspor tersebut. Gunakan [Night Light](assets/audio/night-light.ogg), instrumental lo-fi santai, sebagai BGM default. Untuk suasana ceria dan ringan, tersedia pilihan *Boba Date* oleh Stream Café. Ambil dari `D:/Videos/TxShd/Music/stream-cafe-boba-date.m4a` atau cache DropLoad `storage/downloads/materials/bgm/stream-cafe-boba-date.m4a`. Ukur level lagu yang dipilih dan sesuaikan gain dengan narasi. Jaga narasi di depan. Pada setiap cut editorial ke shot atau adegan baru, termasuk dari hook ke cerita, bunyikan [klik transisi](assets/audio/scene-click.flac) satu kali pada gain linear 0,5. Pergantian subtitle dan gerakan Xish dalam shot yang sama tetap mengalir tanpa klik tambahan. [Panduan mixing](references/rendering.md#mix-narasi-musik-dan-klik)
 
 ## Bersihkan rekaman sebelum menyusun timeline
 
@@ -35,7 +35,7 @@ Langsung potong fragmen suara yang terbukti melantur atau artikulasinya tetap ti
 2. Pertahankan urutan dialog dan aksi. Tempatkan `t` pada momen sumber yang dirujuk naskah dan periksa hasil timing di waktu output. Jika naskah memberi cue yang ambigu dan pilihan timing atau aksi bisa mengubah maksudnya, minta klarifikasi sebelum menetapkan beat.
 3. Gunakan dialog tambahan atau revisi hanya ketika diminta user. Untuk proyek yang belum memiliki naskah, minta naskahnya sebelum menyusun timeline produksi.
 
-Pilih penyebutan tim, game, turnamen, atau organisasi yang terbantu oleh logo. Utamakan perkenalan atau momen penting, seperti pengumuman juara. Jika logo sudah jelas di footage atau entitas baru saja dikenalkan, lanjutkan dengan footage dan caption. Gunakan identitas asli pada balon highlight bergaya Xish, dan minimalkan teks kecil-kecil di dalam balon—utamakan angka/judul besar, logo, atau visual grafis sederhana yang langsung terbaca di layar ponsel.
+Gunakan balon Xish saat penonton perlu mengenali subjek yang disebut narator. Untuk orang atau karakter, pilih potret terverifikasi atau cuplikan resmi dari versi game yang sedang dibahas. Untuk studio, tim, turnamen, atau game, gunakan logo aslinya. Tampilkan satu identitas pada penyebutan pertama yang penting. Bila subjek sudah jelas di footage, teruskan dengan caption. Jaga proporsi logo dan pilih crop wajah yang terbaca di ponsel. Tempatkan balon di ruang kosong agar wajah, HUD, dan aksi utama tetap terlihat.
 
 ## Referensi teknis
 
