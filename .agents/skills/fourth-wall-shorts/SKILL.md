@@ -31,6 +31,8 @@ Langsung potong fragmen suara yang terbukti melantur atau artikulasinya tetap ti
 
 ## Dari naskah ke timeline
 
+Jadikan gameplay atau trailer bergerak sebagai visual utama untuk pembuka, contoh, dan penutup. Siapkan beberapa shot yang memperlihatkan aksi atau fitur yang disebut narator. Pakai gambar diam seperlunya untuk bukti spesifik seperti sampul edisi, potret, atau data, lalu kembali ke footage. Pan dan zoom pada gambar diam hanya membantu penekanan. Periksa beberapa titik di sepanjang ekspor untuk memastikan tiap contoh utama memperlihatkan gerakan dari sumber video.
+
 1. Baca naskah bersama klip sumber. Petakan dialog Xish ke `say.line` dengan kata-kata asli dari naskah (pecah ke potongan pendek 1–2 baris agar selalu muat di safe zone), lalu terjemahkan arahan aksi ke beat seperti `point`, `look_camera`, atau `break_frame`. Hindari `freeze` yang memutus ritme kecuali diminta secara eksplisit; langsung potong antar-shot agar tempo tetap rapat.
 2. Pertahankan urutan dialog dan aksi. Tempatkan `t` pada momen sumber yang dirujuk naskah dan periksa hasil timing di waktu output. Jika naskah memberi cue yang ambigu dan pilihan timing atau aksi bisa mengubah maksudnya, minta klarifikasi sebelum menetapkan beat.
 3. Gunakan dialog tambahan atau revisi hanya ketika diminta user. Untuk proyek yang belum memiliki naskah, minta naskahnya sebelum menyusun timeline produksi.
