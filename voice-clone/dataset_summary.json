@@ -1,0 +1,202 @@
+{
+  "file_count": 27,
+  "raw_total_sec": 1238.75,
+  "raw_total_min": 20.65,
+  "clean_total_sec": 1191.95,
+  "clean_total_min": 19.87,
+  "sample_rate": 40000,
+  "channels": 1,
+  "zip_path": "d:\\Dev\\.Projects\\AutoCut\\voice-clone\\txshd_voice_dataset.zip",
+  "zip_size_mb": 77.49,
+  "clips": [
+    {
+      "index": 1,
+      "file": "01_game_simulator_yang_gak_perlu_dimainin.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Agustus\\Game Simulator Yang Gak Perlu dimainin\\#audio.wav",
+      "raw_sec": 33.89,
+      "clean_sec": 31.48
+    },
+    {
+      "index": 2,
+      "file": "02_beda_ppsspp_gold_sama_enggak.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Agustus\\beda ppsspp gold sama enggak\\#audio.wav",
+      "raw_sec": 39.31,
+      "clean_sec": 37.24
+    },
+    {
+      "index": 3,
+      "file": "03_3_game_asik_buat_mabar_1.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Juli\\3 Game Asik Buat Mabar #1\\#audio.wav",
+      "raw_sec": 48.19,
+      "clean_sec": 45.8
+    },
+    {
+      "index": 4,
+      "file": "04_excel_esports.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Juli\\Excel Esports\\#audio.wav",
+      "raw_sec": 43.6,
+      "clean_sec": 40.02
+    },
+    {
+      "index": 5,
+      "file": "05_god_hand_gak_ada_lanjutannya.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Juli\\God Hand Gak Ada Lanjutannya\\#audio.wav",
+      "raw_sec": 45.07,
+      "clean_sec": 42.43
+    },
+    {
+      "index": 6,
+      "file": "06_paddle_paddle_paddle.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Juli\\Paddle paddle paddle\\#audio.wav",
+      "raw_sec": 50.21,
+      "clean_sec": 48.24
+    },
+    {
+      "index": 7,
+      "file": "07_stone_simulator.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\Juli\\Stone Simulator\\#audio.wav",
+      "raw_sec": 32.52,
+      "clean_sec": 30.81
+    },
+    {
+      "index": 8,
+      "file": "08_among_us.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Among Us\\#audio.wav",
+      "raw_sec": 44.33,
+      "clean_sec": 43.57
+    },
+    {
+      "index": 9,
+      "file": "09_drama_fortnite.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Drama Fortnite\\#audio.wav",
+      "raw_sec": 42.28,
+      "clean_sec": 41.14
+    },
+    {
+      "index": 10,
+      "file": "10_esport_hadiah_majalah.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Esport Hadiah Majalah\\#audio.wav",
+      "raw_sec": 48.15,
+      "clean_sec": 46.96
+    },
+    {
+      "index": 11,
+      "file": "11_flappy_bird.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Flappy Bird\\#audio.wav",
+      "raw_sec": 48.43,
+      "clean_sec": 46.49
+    },
+    {
+      "index": 12,
+      "file": "12_game_atari_banyak_dibuang.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Game Atari Banyak Dibuang\\#audio.wav",
+      "raw_sec": 45.66,
+      "clean_sec": 44.38
+    },
+    {
+      "index": 13,
+      "file": "13_gamechops.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Gamechops\\#audio.wav",
+      "raw_sec": 52.77,
+      "clean_sec": 51.9
+    },
+    {
+      "index": 14,
+      "file": "14_getting_over_it.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Getting Over It\\#audio.wav",
+      "raw_sec": 43.89,
+      "clean_sec": 40.46
+    },
+    {
+      "index": 15,
+      "file": "15_hadiah_ti_40_juta_dollar.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Hadiah TI 40 Juta Dollar\\#audio.wav",
+      "raw_sec": 51.0,
+      "clean_sec": 50.8
+    },
+    {
+      "index": 16,
+      "file": "16_harvest_moon_dan_story_of_seasons.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Harvest Moon dan Story of Seasons\\#audio.wav",
+      "raw_sec": 47.68,
+      "clean_sec": 47.43
+    },
+    {
+      "index": 17,
+      "file": "17_hesoyam_gta_sa.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Hesoyam GTA SA\\#audio.wav",
+      "raw_sec": 44.61,
+      "clean_sec": 42.68
+    },
+    {
+      "index": 18,
+      "file": "18_kabut_silent_hill.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Kabut Silent Hill\\#audio.wav",
+      "raw_sec": 57.48,
+      "clean_sec": 55.02
+    },
+    {
+      "index": 19,
+      "file": "19_konami_code.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Konami Code\\#audio.wav",
+      "raw_sec": 57.76,
+      "clean_sec": 54.02
+    },
+    {
+      "index": 20,
+      "file": "20_kumis_mario.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Kumis Mario\\#audio.wav",
+      "raw_sec": 35.4,
+      "clean_sec": 32.61
+    },
+    {
+      "index": 21,
+      "file": "21_ps_2_laku_banget.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\PS 2 Laku Banget\\#audio.wav",
+      "raw_sec": 47.43,
+      "clean_sec": 46.98
+    },
+    {
+      "index": 22,
+      "file": "22_pac_man_gak_bisa_tamat.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Pac man gak bisa tamat\\#audio.wav",
+      "raw_sec": 51.72,
+      "clean_sec": 51.06
+    },
+    {
+      "index": 23,
+      "file": "23_pelatih_tim_dota_2_playtime.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Pelatih Tim Dota 2 Playtime\\#audio.wav",
+      "raw_sec": 43.65,
+      "clean_sec": 42.88
+    },
+    {
+      "index": 24,
+      "file": "24_snake_game_hp_jadul.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Snake Game Hp Jadul\\#audio.wav",
+      "raw_sec": 48.27,
+      "clean_sec": 46.9
+    },
+    {
+      "index": 25,
+      "file": "25_tetris.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Tetris\\#audio.wav",
+      "raw_sec": 47.15,
+      "clean_sec": 46.9
+    },
+    {
+      "index": 26,
+      "file": "26_undertale.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Undertale\\#audio.wav",
+      "raw_sec": 46.2,
+      "clean_sec": 42.4
+    },
+    {
+      "index": 27,
+      "file": "27_vtuber_fefe.wav",
+      "source": "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\VTuber Fefe\\#audio.wav",
+      "raw_sec": 42.1,
+      "clean_sec": 41.32
+    }
+  ]
+}

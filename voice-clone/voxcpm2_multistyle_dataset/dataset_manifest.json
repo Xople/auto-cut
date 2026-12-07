@@ -1,0 +1,3493 @@
+{
+  "dataset_type": "VoxCPM2 Multi-Style & Multi-Emotion LoRA (16kHz mono PCM16 -> 48kHz output)",
+  "speaker": "txshd",
+  "language": "id",
+  "styles_count": 8,
+  "clip_count": 221,
+  "total_sec": 1562.86,
+  "total_min": 26.05,
+  "duration_stats_sec": {
+    "min": 2.8,
+    "median": 7.22,
+    "mean": 7.07,
+    "max": 11.04
+  },
+  "sample_rate": 16000,
+  "output_sample_rate": 48000,
+  "channels": 1,
+  "style_stats": {
+    "annoyed": {
+      "clip_count": 26,
+      "total_sec": 181.52,
+      "total_min": 3.03,
+      "primary_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ]
+    },
+    "conversational": {
+      "clip_count": 26,
+      "total_sec": 166.4,
+      "total_min": 2.77,
+      "primary_prompt": "conversational, warm, relaxed pace, natural breath",
+      "prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ]
+    },
+    "excited": {
+      "clip_count": 26,
+      "total_sec": 175.75,
+      "total_min": 2.93,
+      "primary_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ]
+    },
+    "informational": {
+      "clip_count": 25,
+      "total_sec": 224.2,
+      "total_min": 3.74,
+      "primary_prompt": "informational, formal news anchor, clear steady tone",
+      "prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ]
+    },
+    "narration": {
+      "clip_count": 26,
+      "total_sec": 226.21,
+      "total_min": 3.77,
+      "primary_prompt": "narration, slow, deep, atmospheric storytelling",
+      "prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ]
+    },
+    "persuasive": {
+      "clip_count": 27,
+      "total_sec": 188.1,
+      "total_min": 3.13,
+      "primary_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ]
+    },
+    "sad": {
+      "clip_count": 36,
+      "total_sec": 214.9,
+      "total_min": 3.58,
+      "primary_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ]
+    },
+    "whisper": {
+      "clip_count": 29,
+      "total_sec": 185.78,
+      "total_min": 3.1,
+      "primary_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ]
+    }
+  },
+  "reference_clips": {
+    "annoyed": {
+      "style": "annoyed",
+      "ref_file": "ref_clips/ref_annoyed.wav",
+      "source_clip": "txshd_annoyed_012.wav",
+      "duration": 8.1,
+      "rms_db": -18.76,
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone"
+    },
+    "conversational": {
+      "style": "conversational",
+      "ref_file": "ref_clips/ref_conversational.wav",
+      "source_clip": "txshd_conversational_015.wav",
+      "duration": 7.66,
+      "rms_db": -18.35,
+      "style_prompt": "conversational, warm, relaxed pace, natural breath"
+    },
+    "excited": {
+      "style": "excited",
+      "ref_file": "ref_clips/ref_excited.wav",
+      "source_clip": "txshd_excited_005.wav",
+      "duration": 7.88,
+      "rms_db": -17.63,
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace"
+    },
+    "informational": {
+      "style": "informational",
+      "ref_file": "ref_clips/ref_informational.wav",
+      "source_clip": "txshd_informational_010.wav",
+      "duration": 8.02,
+      "rms_db": -18.27,
+      "style_prompt": "informational, formal news anchor, clear steady tone"
+    },
+    "narration": {
+      "style": "narration",
+      "ref_file": "ref_clips/ref_narration.wav",
+      "source_clip": "txshd_narration_002.wav",
+      "duration": 7.88,
+      "rms_db": -17.5,
+      "style_prompt": "narration, slow, deep, atmospheric storytelling"
+    },
+    "persuasive": {
+      "style": "persuasive",
+      "ref_file": "ref_clips/ref_persuasive.wav",
+      "source_clip": "txshd_persuasive_004.wav",
+      "duration": 7.78,
+      "rms_db": -18.12,
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover"
+    },
+    "sad": {
+      "style": "sad",
+      "ref_file": "ref_clips/ref_sad.wav",
+      "source_clip": "txshd_sad_001.wav",
+      "duration": 8.06,
+      "rms_db": -18.7,
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone"
+    },
+    "whisper": {
+      "style": "whisper",
+      "ref_file": "ref_clips/ref_whisper.wav",
+      "source_clip": "txshd_whisper_003.wav",
+      "duration": 7.86,
+      "rms_db": -18.72,
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow"
+    }
+  },
+  "zip_path": "d:\\Dev\\.Projects\\AutoCut\\voice-clone\\txshd_voxcpm2_multistyle_dataset.zip",
+  "clips": [
+    {
+      "id": 1,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_001.wav",
+      "filename": "txshd_annoyed_001.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.32,
+      "rms_db": -18.37
+    },
+    {
+      "id": 2,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_002.wav",
+      "filename": "txshd_annoyed_002.wav",
+      "source_file": "annoyed.wav",
+      "duration": 5.86,
+      "rms_db": -17.8
+    },
+    {
+      "id": 3,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_003.wav",
+      "filename": "txshd_annoyed_003.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.48,
+      "rms_db": -16.44
+    },
+    {
+      "id": 4,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_004.wav",
+      "filename": "txshd_annoyed_004.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.52,
+      "rms_db": -17.86
+    },
+    {
+      "id": 5,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_005.wav",
+      "filename": "txshd_annoyed_005.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.16,
+      "rms_db": -17.82
+    },
+    {
+      "id": 6,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_006.wav",
+      "filename": "txshd_annoyed_006.wav",
+      "source_file": "annoyed.wav",
+      "duration": 10.08,
+      "rms_db": -18.28
+    },
+    {
+      "id": 7,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_007.wav",
+      "filename": "txshd_annoyed_007.wav",
+      "source_file": "annoyed.wav",
+      "duration": 5.7,
+      "rms_db": -16.73
+    },
+    {
+      "id": 8,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_008.wav",
+      "filename": "txshd_annoyed_008.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.8,
+      "rms_db": -17.19
+    },
+    {
+      "id": 9,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_009.wav",
+      "filename": "txshd_annoyed_009.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.92,
+      "rms_db": -17.47
+    },
+    {
+      "id": 10,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_010.wav",
+      "filename": "txshd_annoyed_010.wav",
+      "source_file": "annoyed.wav",
+      "duration": 8.34,
+      "rms_db": -18.59
+    },
+    {
+      "id": 11,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_011.wav",
+      "filename": "txshd_annoyed_011.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.14,
+      "rms_db": -17.26
+    },
+    {
+      "id": 12,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_012.wav",
+      "filename": "txshd_annoyed_012.wav",
+      "source_file": "annoyed.wav",
+      "duration": 8.1,
+      "rms_db": -18.76
+    },
+    {
+      "id": 13,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_013.wav",
+      "filename": "txshd_annoyed_013.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.9,
+      "rms_db": -18.14
+    },
+    {
+      "id": 14,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_014.wav",
+      "filename": "txshd_annoyed_014.wav",
+      "source_file": "annoyed.wav",
+      "duration": 9.54,
+      "rms_db": -18.36
+    },
+    {
+      "id": 15,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_015.wav",
+      "filename": "txshd_annoyed_015.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.38,
+      "rms_db": -17.04
+    },
+    {
+      "id": 16,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_016.wav",
+      "filename": "txshd_annoyed_016.wav",
+      "source_file": "annoyed.wav",
+      "duration": 4.72,
+      "rms_db": -18.24
+    },
+    {
+      "id": 17,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_017.wav",
+      "filename": "txshd_annoyed_017.wav",
+      "source_file": "annoyed.wav",
+      "duration": 3.1,
+      "rms_db": -17.95
+    },
+    {
+      "id": 18,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_018.wav",
+      "filename": "txshd_annoyed_018.wav",
+      "source_file": "annoyed.wav",
+      "duration": 9.08,
+      "rms_db": -17.06
+    },
+    {
+      "id": 19,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_019.wav",
+      "filename": "txshd_annoyed_019.wav",
+      "source_file": "annoyed.wav",
+      "duration": 4.04,
+      "rms_db": -18.63
+    },
+    {
+      "id": 20,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_020.wav",
+      "filename": "txshd_annoyed_020.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.42,
+      "rms_db": -18.36
+    },
+    {
+      "id": 21,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_021.wav",
+      "filename": "txshd_annoyed_021.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.28,
+      "rms_db": -19.47
+    },
+    {
+      "id": 22,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_022.wav",
+      "filename": "txshd_annoyed_022.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.22,
+      "rms_db": -19.13
+    },
+    {
+      "id": 23,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_023.wav",
+      "filename": "txshd_annoyed_023.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.8,
+      "rms_db": -18.98
+    },
+    {
+      "id": 24,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_024.wav",
+      "filename": "txshd_annoyed_024.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.82,
+      "rms_db": -17.59
+    },
+    {
+      "id": 25,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_025.wav",
+      "filename": "txshd_annoyed_025.wav",
+      "source_file": "annoyed.wav",
+      "duration": 7.54,
+      "rms_db": -17.84
+    },
+    {
+      "id": 26,
+      "style": "annoyed",
+      "style_prompt": "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+      "style_prompt_variants": [
+        "annoyed, firm, sharp articulation, frustrated sarcastic tone",
+        "irritated stern voice, intense emphasis, sharp indignant delivery",
+        "frustrated critical tone, assertive emphatic speech"
+      ],
+      "audio": "wavs/txshd_annoyed_026.wav",
+      "filename": "txshd_annoyed_026.wav",
+      "source_file": "annoyed.wav",
+      "duration": 6.26,
+      "rms_db": -17.65
+    },
+    {
+      "id": 27,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_001.wav",
+      "filename": "txshd_conversational_001.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.5,
+      "rms_db": -17.82
+    },
+    {
+      "id": 28,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_002.wav",
+      "filename": "txshd_conversational_002.wav",
+      "source_file": "conversational.wav",
+      "duration": 5.92,
+      "rms_db": -16.31
+    },
+    {
+      "id": 29,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_003.wav",
+      "filename": "txshd_conversational_003.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.82,
+      "rms_db": -16.92
+    },
+    {
+      "id": 30,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_004.wav",
+      "filename": "txshd_conversational_004.wav",
+      "source_file": "conversational.wav",
+      "duration": 5.46,
+      "rms_db": -16.42
+    },
+    {
+      "id": 31,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_005.wav",
+      "filename": "txshd_conversational_005.wav",
+      "source_file": "conversational.wav",
+      "duration": 5.56,
+      "rms_db": -17.43
+    },
+    {
+      "id": 32,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_006.wav",
+      "filename": "txshd_conversational_006.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.1,
+      "rms_db": -19.15
+    },
+    {
+      "id": 33,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_007.wav",
+      "filename": "txshd_conversational_007.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.8,
+      "rms_db": -17.34
+    },
+    {
+      "id": 34,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_008.wav",
+      "filename": "txshd_conversational_008.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.92,
+      "rms_db": -19.6
+    },
+    {
+      "id": 35,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_009.wav",
+      "filename": "txshd_conversational_009.wav",
+      "source_file": "conversational.wav",
+      "duration": 5.78,
+      "rms_db": -18.39
+    },
+    {
+      "id": 36,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_010.wav",
+      "filename": "txshd_conversational_010.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.56,
+      "rms_db": -20.02
+    },
+    {
+      "id": 37,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_011.wav",
+      "filename": "txshd_conversational_011.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.86,
+      "rms_db": -20.69
+    },
+    {
+      "id": 38,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_012.wav",
+      "filename": "txshd_conversational_012.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.78,
+      "rms_db": -17.68
+    },
+    {
+      "id": 39,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_013.wav",
+      "filename": "txshd_conversational_013.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.84,
+      "rms_db": -17.89
+    },
+    {
+      "id": 40,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_014.wav",
+      "filename": "txshd_conversational_014.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.08,
+      "rms_db": -19.34
+    },
+    {
+      "id": 41,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_015.wav",
+      "filename": "txshd_conversational_015.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.66,
+      "rms_db": -18.35
+    },
+    {
+      "id": 42,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_016.wav",
+      "filename": "txshd_conversational_016.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.76,
+      "rms_db": -18.1
+    },
+    {
+      "id": 43,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_017.wav",
+      "filename": "txshd_conversational_017.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.14,
+      "rms_db": -16.56
+    },
+    {
+      "id": 44,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_018.wav",
+      "filename": "txshd_conversational_018.wav",
+      "source_file": "conversational.wav",
+      "duration": 3.2,
+      "rms_db": -16.15
+    },
+    {
+      "id": 45,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_019.wav",
+      "filename": "txshd_conversational_019.wav",
+      "source_file": "conversational.wav",
+      "duration": 3.94,
+      "rms_db": -17.25
+    },
+    {
+      "id": 46,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_020.wav",
+      "filename": "txshd_conversational_020.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.4,
+      "rms_db": -17.97
+    },
+    {
+      "id": 47,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_021.wav",
+      "filename": "txshd_conversational_021.wav",
+      "source_file": "conversational.wav",
+      "duration": 5.6,
+      "rms_db": -16.49
+    },
+    {
+      "id": 48,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_022.wav",
+      "filename": "txshd_conversational_022.wav",
+      "source_file": "conversational.wav",
+      "duration": 7.06,
+      "rms_db": -20.22
+    },
+    {
+      "id": 49,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_023.wav",
+      "filename": "txshd_conversational_023.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.92,
+      "rms_db": -18.17
+    },
+    {
+      "id": 50,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_024.wav",
+      "filename": "txshd_conversational_024.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.54,
+      "rms_db": -19.61
+    },
+    {
+      "id": 51,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_025.wav",
+      "filename": "txshd_conversational_025.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.86,
+      "rms_db": -17.51
+    },
+    {
+      "id": 52,
+      "style": "conversational",
+      "style_prompt": "conversational, warm, relaxed pace, natural breath",
+      "style_prompt_variants": [
+        "conversational, warm, relaxed pace, natural breath",
+        "casual friendly tone, natural Indonesian conversation, relaxed rhythm",
+        "intimate conversational male voice, warm and natural"
+      ],
+      "audio": "wavs/txshd_conversational_026.wav",
+      "filename": "txshd_conversational_026.wav",
+      "source_file": "conversational.wav",
+      "duration": 6.34,
+      "rms_db": -17.63
+    },
+    {
+      "id": 53,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_001.wav",
+      "filename": "txshd_excited_001.wav",
+      "source_file": "excited.wav",
+      "duration": 6.78,
+      "rms_db": -18.27
+    },
+    {
+      "id": 54,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_002.wav",
+      "filename": "txshd_excited_002.wav",
+      "source_file": "excited.wav",
+      "duration": 7.8,
+      "rms_db": -17.83
+    },
+    {
+      "id": 55,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_003.wav",
+      "filename": "txshd_excited_003.wav",
+      "source_file": "excited.wav",
+      "duration": 6.1,
+      "rms_db": -17.38
+    },
+    {
+      "id": 56,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_004.wav",
+      "filename": "txshd_excited_004.wav",
+      "source_file": "excited.wav",
+      "duration": 6.92,
+      "rms_db": -18.38
+    },
+    {
+      "id": 57,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_005.wav",
+      "filename": "txshd_excited_005.wav",
+      "source_file": "excited.wav",
+      "duration": 7.88,
+      "rms_db": -17.63
+    },
+    {
+      "id": 58,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_006.wav",
+      "filename": "txshd_excited_006.wav",
+      "source_file": "excited.wav",
+      "duration": 7.46,
+      "rms_db": -18.24
+    },
+    {
+      "id": 59,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_007.wav",
+      "filename": "txshd_excited_007.wav",
+      "source_file": "excited.wav",
+      "duration": 7.06,
+      "rms_db": -16.88
+    },
+    {
+      "id": 60,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_008.wav",
+      "filename": "txshd_excited_008.wav",
+      "source_file": "excited.wav",
+      "duration": 4.48,
+      "rms_db": -16.99
+    },
+    {
+      "id": 61,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_009.wav",
+      "filename": "txshd_excited_009.wav",
+      "source_file": "excited.wav",
+      "duration": 2.82,
+      "rms_db": -18.9
+    },
+    {
+      "id": 62,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_010.wav",
+      "filename": "txshd_excited_010.wav",
+      "source_file": "excited.wav",
+      "duration": 7.68,
+      "rms_db": -18.59
+    },
+    {
+      "id": 63,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_011.wav",
+      "filename": "txshd_excited_011.wav",
+      "source_file": "excited.wav",
+      "duration": 6.48,
+      "rms_db": -17.27
+    },
+    {
+      "id": 64,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_012.wav",
+      "filename": "txshd_excited_012.wav",
+      "source_file": "excited.wav",
+      "duration": 7.54,
+      "rms_db": -17.97
+    },
+    {
+      "id": 65,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_013.wav",
+      "filename": "txshd_excited_013.wav",
+      "source_file": "excited.wav",
+      "duration": 6.72,
+      "rms_db": -16.8
+    },
+    {
+      "id": 66,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_014.wav",
+      "filename": "txshd_excited_014.wav",
+      "source_file": "excited.wav",
+      "duration": 7.14,
+      "rms_db": -18.06
+    },
+    {
+      "id": 67,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_015.wav",
+      "filename": "txshd_excited_015.wav",
+      "source_file": "excited.wav",
+      "duration": 5.42,
+      "rms_db": -16.92
+    },
+    {
+      "id": 68,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_016.wav",
+      "filename": "txshd_excited_016.wav",
+      "source_file": "excited.wav",
+      "duration": 9.84,
+      "rms_db": -17.47
+    },
+    {
+      "id": 69,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_017.wav",
+      "filename": "txshd_excited_017.wav",
+      "source_file": "excited.wav",
+      "duration": 6.48,
+      "rms_db": -17.01
+    },
+    {
+      "id": 70,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_018.wav",
+      "filename": "txshd_excited_018.wav",
+      "source_file": "excited.wav",
+      "duration": 8.16,
+      "rms_db": -16.47
+    },
+    {
+      "id": 71,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_019.wav",
+      "filename": "txshd_excited_019.wav",
+      "source_file": "excited.wav",
+      "duration": 6.58,
+      "rms_db": -16.82
+    },
+    {
+      "id": 72,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_020.wav",
+      "filename": "txshd_excited_020.wav",
+      "source_file": "excited.wav",
+      "duration": 7.26,
+      "rms_db": -16.32
+    },
+    {
+      "id": 73,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_021.wav",
+      "filename": "txshd_excited_021.wav",
+      "source_file": "excited.wav",
+      "duration": 9.94,
+      "rms_db": -17.1
+    },
+    {
+      "id": 74,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_022.wav",
+      "filename": "txshd_excited_022.wav",
+      "source_file": "excited.wav",
+      "duration": 3.56,
+      "rms_db": -16.5
+    },
+    {
+      "id": 75,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_023.wav",
+      "filename": "txshd_excited_023.wav",
+      "source_file": "excited.wav",
+      "duration": 6.34,
+      "rms_db": -17.72
+    },
+    {
+      "id": 76,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_024.wav",
+      "filename": "txshd_excited_024.wav",
+      "source_file": "excited.wav",
+      "duration": 5.88,
+      "rms_db": -16.6
+    },
+    {
+      "id": 77,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_025.wav",
+      "filename": "txshd_excited_025.wav",
+      "source_file": "excited.wav",
+      "duration": 6.0,
+      "rms_db": -17.99
+    },
+    {
+      "id": 78,
+      "style": "excited",
+      "style_prompt": "excited, enthusiastic, energetic, fast upbeat pace",
+      "style_prompt_variants": [
+        "excited, enthusiastic, energetic, fast upbeat pace",
+        "amazed, hyped tone, high energy, joyful emphasis",
+        "thrilled expressive voice, lively upbeat rhythm"
+      ],
+      "audio": "wavs/txshd_excited_026.wav",
+      "filename": "txshd_excited_026.wav",
+      "source_file": "excited.wav",
+      "duration": 7.43,
+      "rms_db": -17.83
+    },
+    {
+      "id": 79,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_001.wav",
+      "filename": "txshd_informational_001.wav",
+      "source_file": "informational.wav",
+      "duration": 10.42,
+      "rms_db": -19.02
+    },
+    {
+      "id": 80,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_002.wav",
+      "filename": "txshd_informational_002.wav",
+      "source_file": "informational.wav",
+      "duration": 9.42,
+      "rms_db": -17.16
+    },
+    {
+      "id": 81,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_003.wav",
+      "filename": "txshd_informational_003.wav",
+      "source_file": "informational.wav",
+      "duration": 9.52,
+      "rms_db": -17.54
+    },
+    {
+      "id": 82,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_004.wav",
+      "filename": "txshd_informational_004.wav",
+      "source_file": "informational.wav",
+      "duration": 8.52,
+      "rms_db": -16.62
+    },
+    {
+      "id": 83,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_005.wav",
+      "filename": "txshd_informational_005.wav",
+      "source_file": "informational.wav",
+      "duration": 8.82,
+      "rms_db": -16.55
+    },
+    {
+      "id": 84,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_006.wav",
+      "filename": "txshd_informational_006.wav",
+      "source_file": "informational.wav",
+      "duration": 9.3,
+      "rms_db": -17.84
+    },
+    {
+      "id": 85,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_007.wav",
+      "filename": "txshd_informational_007.wav",
+      "source_file": "informational.wav",
+      "duration": 9.88,
+      "rms_db": -16.95
+    },
+    {
+      "id": 86,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_008.wav",
+      "filename": "txshd_informational_008.wav",
+      "source_file": "informational.wav",
+      "duration": 8.54,
+      "rms_db": -19.58
+    },
+    {
+      "id": 87,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_009.wav",
+      "filename": "txshd_informational_009.wav",
+      "source_file": "informational.wav",
+      "duration": 9.02,
+      "rms_db": -17.58
+    },
+    {
+      "id": 88,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_010.wav",
+      "filename": "txshd_informational_010.wav",
+      "source_file": "informational.wav",
+      "duration": 8.02,
+      "rms_db": -18.27
+    },
+    {
+      "id": 89,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_011.wav",
+      "filename": "txshd_informational_011.wav",
+      "source_file": "informational.wav",
+      "duration": 8.58,
+      "rms_db": -17.42
+    },
+    {
+      "id": 90,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_012.wav",
+      "filename": "txshd_informational_012.wav",
+      "source_file": "informational.wav",
+      "duration": 9.48,
+      "rms_db": -19.23
+    },
+    {
+      "id": 91,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_013.wav",
+      "filename": "txshd_informational_013.wav",
+      "source_file": "informational.wav",
+      "duration": 10.0,
+      "rms_db": -16.16
+    },
+    {
+      "id": 92,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_014.wav",
+      "filename": "txshd_informational_014.wav",
+      "source_file": "informational.wav",
+      "duration": 9.0,
+      "rms_db": -17.75
+    },
+    {
+      "id": 93,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_015.wav",
+      "filename": "txshd_informational_015.wav",
+      "source_file": "informational.wav",
+      "duration": 10.18,
+      "rms_db": -16.88
+    },
+    {
+      "id": 94,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_016.wav",
+      "filename": "txshd_informational_016.wav",
+      "source_file": "informational.wav",
+      "duration": 10.96,
+      "rms_db": -17.43
+    },
+    {
+      "id": 95,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_017.wav",
+      "filename": "txshd_informational_017.wav",
+      "source_file": "informational.wav",
+      "duration": 8.84,
+      "rms_db": -16.69
+    },
+    {
+      "id": 96,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_018.wav",
+      "filename": "txshd_informational_018.wav",
+      "source_file": "informational.wav",
+      "duration": 10.18,
+      "rms_db": -18.37
+    },
+    {
+      "id": 97,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_019.wav",
+      "filename": "txshd_informational_019.wav",
+      "source_file": "informational.wav",
+      "duration": 4.5,
+      "rms_db": -18.52
+    },
+    {
+      "id": 98,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_020.wav",
+      "filename": "txshd_informational_020.wav",
+      "source_file": "informational.wav",
+      "duration": 7.88,
+      "rms_db": -18.85
+    },
+    {
+      "id": 99,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_021.wav",
+      "filename": "txshd_informational_021.wav",
+      "source_file": "informational.wav",
+      "duration": 9.24,
+      "rms_db": -17.31
+    },
+    {
+      "id": 100,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_022.wav",
+      "filename": "txshd_informational_022.wav",
+      "source_file": "informational.wav",
+      "duration": 8.6,
+      "rms_db": -18.02
+    },
+    {
+      "id": 101,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_023.wav",
+      "filename": "txshd_informational_023.wav",
+      "source_file": "informational.wav",
+      "duration": 10.44,
+      "rms_db": -18.65
+    },
+    {
+      "id": 102,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_024.wav",
+      "filename": "txshd_informational_024.wav",
+      "source_file": "informational.wav",
+      "duration": 8.48,
+      "rms_db": -16.9
+    },
+    {
+      "id": 103,
+      "style": "informational",
+      "style_prompt": "informational, formal news anchor, clear steady tone",
+      "style_prompt_variants": [
+        "informational, formal news anchor, clear steady tone",
+        "objective documentary narrator, crisp articulation, measured formal pace",
+        "authoritative news broadcast voice, neutral clear delivery"
+      ],
+      "audio": "wavs/txshd_informational_025.wav",
+      "filename": "txshd_informational_025.wav",
+      "source_file": "informational.wav",
+      "duration": 6.38,
+      "rms_db": -16.72
+    },
+    {
+      "id": 104,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_001.wav",
+      "filename": "txshd_narration_001.wav",
+      "source_file": "narration.wav",
+      "duration": 7.24,
+      "rms_db": -18.25
+    },
+    {
+      "id": 105,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_002.wav",
+      "filename": "txshd_narration_002.wav",
+      "source_file": "narration.wav",
+      "duration": 7.88,
+      "rms_db": -17.5
+    },
+    {
+      "id": 106,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_003.wav",
+      "filename": "txshd_narration_003.wav",
+      "source_file": "narration.wav",
+      "duration": 9.5,
+      "rms_db": -17.85
+    },
+    {
+      "id": 107,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_004.wav",
+      "filename": "txshd_narration_004.wav",
+      "source_file": "narration.wav",
+      "duration": 9.2,
+      "rms_db": -18.09
+    },
+    {
+      "id": 108,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_005.wav",
+      "filename": "txshd_narration_005.wav",
+      "source_file": "narration.wav",
+      "duration": 9.8,
+      "rms_db": -18.02
+    },
+    {
+      "id": 109,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_006.wav",
+      "filename": "txshd_narration_006.wav",
+      "source_file": "narration.wav",
+      "duration": 8.72,
+      "rms_db": -19.59
+    },
+    {
+      "id": 110,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_007.wav",
+      "filename": "txshd_narration_007.wav",
+      "source_file": "narration.wav",
+      "duration": 9.18,
+      "rms_db": -18.38
+    },
+    {
+      "id": 111,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_008.wav",
+      "filename": "txshd_narration_008.wav",
+      "source_file": "narration.wav",
+      "duration": 9.18,
+      "rms_db": -17.13
+    },
+    {
+      "id": 112,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_009.wav",
+      "filename": "txshd_narration_009.wav",
+      "source_file": "narration.wav",
+      "duration": 8.44,
+      "rms_db": -16.7
+    },
+    {
+      "id": 113,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_010.wav",
+      "filename": "txshd_narration_010.wav",
+      "source_file": "narration.wav",
+      "duration": 6.78,
+      "rms_db": -17.48
+    },
+    {
+      "id": 114,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_011.wav",
+      "filename": "txshd_narration_011.wav",
+      "source_file": "narration.wav",
+      "duration": 2.98,
+      "rms_db": -17.19
+    },
+    {
+      "id": 115,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_012.wav",
+      "filename": "txshd_narration_012.wav",
+      "source_file": "narration.wav",
+      "duration": 7.82,
+      "rms_db": -17.8
+    },
+    {
+      "id": 116,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_013.wav",
+      "filename": "txshd_narration_013.wav",
+      "source_file": "narration.wav",
+      "duration": 9.08,
+      "rms_db": -17.37
+    },
+    {
+      "id": 117,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_014.wav",
+      "filename": "txshd_narration_014.wav",
+      "source_file": "narration.wav",
+      "duration": 8.48,
+      "rms_db": -18.6
+    },
+    {
+      "id": 118,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_015.wav",
+      "filename": "txshd_narration_015.wav",
+      "source_file": "narration.wav",
+      "duration": 9.92,
+      "rms_db": -17.4
+    },
+    {
+      "id": 119,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_016.wav",
+      "filename": "txshd_narration_016.wav",
+      "source_file": "narration.wav",
+      "duration": 9.1,
+      "rms_db": -18.44
+    },
+    {
+      "id": 120,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_017.wav",
+      "filename": "txshd_narration_017.wav",
+      "source_file": "narration.wav",
+      "duration": 10.1,
+      "rms_db": -18.07
+    },
+    {
+      "id": 121,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_018.wav",
+      "filename": "txshd_narration_018.wav",
+      "source_file": "narration.wav",
+      "duration": 9.48,
+      "rms_db": -17.69
+    },
+    {
+      "id": 122,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_019.wav",
+      "filename": "txshd_narration_019.wav",
+      "source_file": "narration.wav",
+      "duration": 8.5,
+      "rms_db": -18.04
+    },
+    {
+      "id": 123,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_020.wav",
+      "filename": "txshd_narration_020.wav",
+      "source_file": "narration.wav",
+      "duration": 9.54,
+      "rms_db": -17.08
+    },
+    {
+      "id": 124,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_021.wav",
+      "filename": "txshd_narration_021.wav",
+      "source_file": "narration.wav",
+      "duration": 9.12,
+      "rms_db": -19.15
+    },
+    {
+      "id": 125,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_022.wav",
+      "filename": "txshd_narration_022.wav",
+      "source_file": "narration.wav",
+      "duration": 9.18,
+      "rms_db": -17.43
+    },
+    {
+      "id": 126,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_023.wav",
+      "filename": "txshd_narration_023.wav",
+      "source_file": "narration.wav",
+      "duration": 8.4,
+      "rms_db": -17.18
+    },
+    {
+      "id": 127,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_024.wav",
+      "filename": "txshd_narration_024.wav",
+      "source_file": "narration.wav",
+      "duration": 8.84,
+      "rms_db": -17.87
+    },
+    {
+      "id": 128,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_025.wav",
+      "filename": "txshd_narration_025.wav",
+      "source_file": "narration.wav",
+      "duration": 9.9,
+      "rms_db": -17.7
+    },
+    {
+      "id": 129,
+      "style": "narration",
+      "style_prompt": "narration, slow, deep, atmospheric storytelling",
+      "style_prompt_variants": [
+        "narration, slow, deep, atmospheric storytelling",
+        "cinematic storytelling narration, calm deep voice, deliberate pace",
+        "expressive narrative voice, resonant tone, slow steady rhythm"
+      ],
+      "audio": "wavs/txshd_narration_026.wav",
+      "filename": "txshd_narration_026.wav",
+      "source_file": "narration.wav",
+      "duration": 9.85,
+      "rms_db": -18.14
+    },
+    {
+      "id": 130,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_001.wav",
+      "filename": "txshd_persuasive_001.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.5,
+      "rms_db": -18.41
+    },
+    {
+      "id": 131,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_002.wav",
+      "filename": "txshd_persuasive_002.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.16,
+      "rms_db": -18.68
+    },
+    {
+      "id": 132,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_003.wav",
+      "filename": "txshd_persuasive_003.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.64,
+      "rms_db": -18.35
+    },
+    {
+      "id": 133,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_004.wav",
+      "filename": "txshd_persuasive_004.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.78,
+      "rms_db": -18.12
+    },
+    {
+      "id": 134,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_005.wav",
+      "filename": "txshd_persuasive_005.wav",
+      "source_file": "persuasive.wav",
+      "duration": 5.7,
+      "rms_db": -17.85
+    },
+    {
+      "id": 135,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_006.wav",
+      "filename": "txshd_persuasive_006.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.24,
+      "rms_db": -16.87
+    },
+    {
+      "id": 136,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_007.wav",
+      "filename": "txshd_persuasive_007.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.68,
+      "rms_db": -17.88
+    },
+    {
+      "id": 137,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_008.wav",
+      "filename": "txshd_persuasive_008.wav",
+      "source_file": "persuasive.wav",
+      "duration": 6.58,
+      "rms_db": -16.87
+    },
+    {
+      "id": 138,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_009.wav",
+      "filename": "txshd_persuasive_009.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.82,
+      "rms_db": -17.12
+    },
+    {
+      "id": 139,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_010.wav",
+      "filename": "txshd_persuasive_010.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.72,
+      "rms_db": -16.65
+    },
+    {
+      "id": 140,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_011.wav",
+      "filename": "txshd_persuasive_011.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.28,
+      "rms_db": -17.8
+    },
+    {
+      "id": 141,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_012.wav",
+      "filename": "txshd_persuasive_012.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.54,
+      "rms_db": -16.72
+    },
+    {
+      "id": 142,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_013.wav",
+      "filename": "txshd_persuasive_013.wav",
+      "source_file": "persuasive.wav",
+      "duration": 6.32,
+      "rms_db": -16.8
+    },
+    {
+      "id": 143,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_014.wav",
+      "filename": "txshd_persuasive_014.wav",
+      "source_file": "persuasive.wav",
+      "duration": 9.02,
+      "rms_db": -18.02
+    },
+    {
+      "id": 144,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_015.wav",
+      "filename": "txshd_persuasive_015.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.04,
+      "rms_db": -18.54
+    },
+    {
+      "id": 145,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_016.wav",
+      "filename": "txshd_persuasive_016.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.6,
+      "rms_db": -17.27
+    },
+    {
+      "id": 146,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_017.wav",
+      "filename": "txshd_persuasive_017.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.96,
+      "rms_db": -18.66
+    },
+    {
+      "id": 147,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_018.wav",
+      "filename": "txshd_persuasive_018.wav",
+      "source_file": "persuasive.wav",
+      "duration": 8.26,
+      "rms_db": -17.37
+    },
+    {
+      "id": 148,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_019.wav",
+      "filename": "txshd_persuasive_019.wav",
+      "source_file": "persuasive.wav",
+      "duration": 3.92,
+      "rms_db": -16.51
+    },
+    {
+      "id": 149,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_020.wav",
+      "filename": "txshd_persuasive_020.wav",
+      "source_file": "persuasive.wav",
+      "duration": 3.42,
+      "rms_db": -19.99
+    },
+    {
+      "id": 150,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_021.wav",
+      "filename": "txshd_persuasive_021.wav",
+      "source_file": "persuasive.wav",
+      "duration": 5.52,
+      "rms_db": -16.05
+    },
+    {
+      "id": 151,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_022.wav",
+      "filename": "txshd_persuasive_022.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.68,
+      "rms_db": -17.38
+    },
+    {
+      "id": 152,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_023.wav",
+      "filename": "txshd_persuasive_023.wav",
+      "source_file": "persuasive.wav",
+      "duration": 6.78,
+      "rms_db": -16.32
+    },
+    {
+      "id": 153,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_024.wav",
+      "filename": "txshd_persuasive_024.wav",
+      "source_file": "persuasive.wav",
+      "duration": 2.8,
+      "rms_db": -15.8
+    },
+    {
+      "id": 154,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_025.wav",
+      "filename": "txshd_persuasive_025.wav",
+      "source_file": "persuasive.wav",
+      "duration": 4.72,
+      "rms_db": -18.31
+    },
+    {
+      "id": 155,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_026.wav",
+      "filename": "txshd_persuasive_026.wav",
+      "source_file": "persuasive.wav",
+      "duration": 7.24,
+      "rms_db": -17.89
+    },
+    {
+      "id": 156,
+      "style": "persuasive",
+      "style_prompt": "persuasive, energetic, punchy commercial voiceover",
+      "style_prompt_variants": [
+        "persuasive, energetic, punchy commercial voiceover",
+        "confident advertising voiceover, engaging rhetorical emphasis, crisp articulation",
+        "dynamic persuasive tone, clear confident projection"
+      ],
+      "audio": "wavs/txshd_persuasive_027.wav",
+      "filename": "txshd_persuasive_027.wav",
+      "source_file": "persuasive.wav",
+      "duration": 6.18,
+      "rms_db": -18.06
+    },
+    {
+      "id": 157,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_001.wav",
+      "filename": "txshd_sad_001.wav",
+      "source_file": "sad.wav",
+      "duration": 8.06,
+      "rms_db": -18.7
+    },
+    {
+      "id": 158,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_002.wav",
+      "filename": "txshd_sad_002.wav",
+      "source_file": "sad.wav",
+      "duration": 3.74,
+      "rms_db": -17.69
+    },
+    {
+      "id": 159,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_003.wav",
+      "filename": "txshd_sad_003.wav",
+      "source_file": "sad.wav",
+      "duration": 3.4,
+      "rms_db": -16.8
+    },
+    {
+      "id": 160,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_004.wav",
+      "filename": "txshd_sad_004.wav",
+      "source_file": "sad.wav",
+      "duration": 8.0,
+      "rms_db": -16.78
+    },
+    {
+      "id": 161,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_005.wav",
+      "filename": "txshd_sad_005.wav",
+      "source_file": "sad.wav",
+      "duration": 7.98,
+      "rms_db": -17.84
+    },
+    {
+      "id": 162,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_006.wav",
+      "filename": "txshd_sad_006.wav",
+      "source_file": "sad.wav",
+      "duration": 6.6,
+      "rms_db": -17.29
+    },
+    {
+      "id": 163,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_007.wav",
+      "filename": "txshd_sad_007.wav",
+      "source_file": "sad.wav",
+      "duration": 3.94,
+      "rms_db": -16.25
+    },
+    {
+      "id": 164,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_008.wav",
+      "filename": "txshd_sad_008.wav",
+      "source_file": "sad.wav",
+      "duration": 8.5,
+      "rms_db": -17.42
+    },
+    {
+      "id": 165,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_009.wav",
+      "filename": "txshd_sad_009.wav",
+      "source_file": "sad.wav",
+      "duration": 5.54,
+      "rms_db": -18.58
+    },
+    {
+      "id": 166,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_010.wav",
+      "filename": "txshd_sad_010.wav",
+      "source_file": "sad.wav",
+      "duration": 3.58,
+      "rms_db": -16.49
+    },
+    {
+      "id": 167,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_011.wav",
+      "filename": "txshd_sad_011.wav",
+      "source_file": "sad.wav",
+      "duration": 4.32,
+      "rms_db": -16.89
+    },
+    {
+      "id": 168,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_012.wav",
+      "filename": "txshd_sad_012.wav",
+      "source_file": "sad.wav",
+      "duration": 8.82,
+      "rms_db": -17.17
+    },
+    {
+      "id": 169,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_013.wav",
+      "filename": "txshd_sad_013.wav",
+      "source_file": "sad.wav",
+      "duration": 4.6,
+      "rms_db": -16.93
+    },
+    {
+      "id": 170,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_014.wav",
+      "filename": "txshd_sad_014.wav",
+      "source_file": "sad.wav",
+      "duration": 5.82,
+      "rms_db": -17.53
+    },
+    {
+      "id": 171,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_015.wav",
+      "filename": "txshd_sad_015.wav",
+      "source_file": "sad.wav",
+      "duration": 8.82,
+      "rms_db": -18.23
+    },
+    {
+      "id": 172,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_016.wav",
+      "filename": "txshd_sad_016.wav",
+      "source_file": "sad.wav",
+      "duration": 7.72,
+      "rms_db": -15.49
+    },
+    {
+      "id": 173,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_017.wav",
+      "filename": "txshd_sad_017.wav",
+      "source_file": "sad.wav",
+      "duration": 6.28,
+      "rms_db": -16.81
+    },
+    {
+      "id": 174,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_018.wav",
+      "filename": "txshd_sad_018.wav",
+      "source_file": "sad.wav",
+      "duration": 3.26,
+      "rms_db": -19.42
+    },
+    {
+      "id": 175,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_019.wav",
+      "filename": "txshd_sad_019.wav",
+      "source_file": "sad.wav",
+      "duration": 8.04,
+      "rms_db": -17.28
+    },
+    {
+      "id": 176,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_020.wav",
+      "filename": "txshd_sad_020.wav",
+      "source_file": "sad.wav",
+      "duration": 6.74,
+      "rms_db": -16.42
+    },
+    {
+      "id": 177,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_021.wav",
+      "filename": "txshd_sad_021.wav",
+      "source_file": "sad.wav",
+      "duration": 7.6,
+      "rms_db": -17.9
+    },
+    {
+      "id": 178,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_022.wav",
+      "filename": "txshd_sad_022.wav",
+      "source_file": "sad.wav",
+      "duration": 3.7,
+      "rms_db": -16.78
+    },
+    {
+      "id": 179,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_023.wav",
+      "filename": "txshd_sad_023.wav",
+      "source_file": "sad.wav",
+      "duration": 4.7,
+      "rms_db": -17.47
+    },
+    {
+      "id": 180,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_024.wav",
+      "filename": "txshd_sad_024.wav",
+      "source_file": "sad.wav",
+      "duration": 5.88,
+      "rms_db": -18.05
+    },
+    {
+      "id": 181,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_025.wav",
+      "filename": "txshd_sad_025.wav",
+      "source_file": "sad.wav",
+      "duration": 3.48,
+      "rms_db": -18.89
+    },
+    {
+      "id": 182,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_026.wav",
+      "filename": "txshd_sad_026.wav",
+      "source_file": "sad.wav",
+      "duration": 3.34,
+      "rms_db": -17.06
+    },
+    {
+      "id": 183,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_027.wav",
+      "filename": "txshd_sad_027.wav",
+      "source_file": "sad.wav",
+      "duration": 5.02,
+      "rms_db": -17.14
+    },
+    {
+      "id": 184,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_028.wav",
+      "filename": "txshd_sad_028.wav",
+      "source_file": "sad.wav",
+      "duration": 3.92,
+      "rms_db": -16.84
+    },
+    {
+      "id": 185,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_029.wav",
+      "filename": "txshd_sad_029.wav",
+      "source_file": "sad.wav",
+      "duration": 5.02,
+      "rms_db": -18.12
+    },
+    {
+      "id": 186,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_030.wav",
+      "filename": "txshd_sad_030.wav",
+      "source_file": "sad.wav",
+      "duration": 9.1,
+      "rms_db": -18.67
+    },
+    {
+      "id": 187,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_031.wav",
+      "filename": "txshd_sad_031.wav",
+      "source_file": "sad.wav",
+      "duration": 3.1,
+      "rms_db": -18.22
+    },
+    {
+      "id": 188,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_032.wav",
+      "filename": "txshd_sad_032.wav",
+      "source_file": "sad.wav",
+      "duration": 11.04,
+      "rms_db": -17.6
+    },
+    {
+      "id": 189,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_033.wav",
+      "filename": "txshd_sad_033.wav",
+      "source_file": "sad.wav",
+      "duration": 5.38,
+      "rms_db": -18.81
+    },
+    {
+      "id": 190,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_034.wav",
+      "filename": "txshd_sad_034.wav",
+      "source_file": "sad.wav",
+      "duration": 9.68,
+      "rms_db": -16.84
+    },
+    {
+      "id": 191,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_035.wav",
+      "filename": "txshd_sad_035.wav",
+      "source_file": "sad.wav",
+      "duration": 6.54,
+      "rms_db": -17.76
+    },
+    {
+      "id": 192,
+      "style": "sad",
+      "style_prompt": "sad, soft, slow, melancholic, gentle emotional tone",
+      "style_prompt_variants": [
+        "sad, soft, slow, melancholic, gentle emotional tone",
+        "sorrowful quiet voice, heavy emotion, slow thoughtful pace",
+        "heartfelt melancholic tone, tender soft delivery, subtle sigh"
+      ],
+      "audio": "wavs/txshd_sad_036.wav",
+      "filename": "txshd_sad_036.wav",
+      "source_file": "sad.wav",
+      "duration": 3.64,
+      "rms_db": -21.33
+    },
+    {
+      "id": 193,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_001.wav",
+      "filename": "txshd_whisper_001.wav",
+      "source_file": "whisper.wav",
+      "duration": 5.58,
+      "rms_db": -21.36
+    },
+    {
+      "id": 194,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_002.wav",
+      "filename": "txshd_whisper_002.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.0,
+      "rms_db": -20.42
+    },
+    {
+      "id": 195,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_003.wav",
+      "filename": "txshd_whisper_003.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.86,
+      "rms_db": -18.72
+    },
+    {
+      "id": 196,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_004.wav",
+      "filename": "txshd_whisper_004.wav",
+      "source_file": "whisper.wav",
+      "duration": 4.2,
+      "rms_db": -18.55
+    },
+    {
+      "id": 197,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_005.wav",
+      "filename": "txshd_whisper_005.wav",
+      "source_file": "whisper.wav",
+      "duration": 3.04,
+      "rms_db": -18.17
+    },
+    {
+      "id": 198,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_006.wav",
+      "filename": "txshd_whisper_006.wav",
+      "source_file": "whisper.wav",
+      "duration": 6.3,
+      "rms_db": -17.9
+    },
+    {
+      "id": 199,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_007.wav",
+      "filename": "txshd_whisper_007.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.02,
+      "rms_db": -17.93
+    },
+    {
+      "id": 200,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_008.wav",
+      "filename": "txshd_whisper_008.wav",
+      "source_file": "whisper.wav",
+      "duration": 10.66,
+      "rms_db": -17.68
+    },
+    {
+      "id": 201,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_009.wav",
+      "filename": "txshd_whisper_009.wav",
+      "source_file": "whisper.wav",
+      "duration": 8.24,
+      "rms_db": -19.66
+    },
+    {
+      "id": 202,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_010.wav",
+      "filename": "txshd_whisper_010.wav",
+      "source_file": "whisper.wav",
+      "duration": 3.08,
+      "rms_db": -16.95
+    },
+    {
+      "id": 203,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_011.wav",
+      "filename": "txshd_whisper_011.wav",
+      "source_file": "whisper.wav",
+      "duration": 4.0,
+      "rms_db": -17.27
+    },
+    {
+      "id": 204,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_012.wav",
+      "filename": "txshd_whisper_012.wav",
+      "source_file": "whisper.wav",
+      "duration": 6.96,
+      "rms_db": -17.85
+    },
+    {
+      "id": 205,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_013.wav",
+      "filename": "txshd_whisper_013.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.12,
+      "rms_db": -16.67
+    },
+    {
+      "id": 206,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_014.wav",
+      "filename": "txshd_whisper_014.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.54,
+      "rms_db": -17.38
+    },
+    {
+      "id": 207,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_015.wav",
+      "filename": "txshd_whisper_015.wav",
+      "source_file": "whisper.wav",
+      "duration": 6.38,
+      "rms_db": -17.14
+    },
+    {
+      "id": 208,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_016.wav",
+      "filename": "txshd_whisper_016.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.2,
+      "rms_db": -16.1
+    },
+    {
+      "id": 209,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_017.wav",
+      "filename": "txshd_whisper_017.wav",
+      "source_file": "whisper.wav",
+      "duration": 5.16,
+      "rms_db": -15.57
+    },
+    {
+      "id": 210,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_018.wav",
+      "filename": "txshd_whisper_018.wav",
+      "source_file": "whisper.wav",
+      "duration": 9.32,
+      "rms_db": -16.26
+    },
+    {
+      "id": 211,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_019.wav",
+      "filename": "txshd_whisper_019.wav",
+      "source_file": "whisper.wav",
+      "duration": 4.16,
+      "rms_db": -16.34
+    },
+    {
+      "id": 212,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_020.wav",
+      "filename": "txshd_whisper_020.wav",
+      "source_file": "whisper.wav",
+      "duration": 4.58,
+      "rms_db": -16.82
+    },
+    {
+      "id": 213,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_021.wav",
+      "filename": "txshd_whisper_021.wav",
+      "source_file": "whisper.wav",
+      "duration": 5.48,
+      "rms_db": -17.67
+    },
+    {
+      "id": 214,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_022.wav",
+      "filename": "txshd_whisper_022.wav",
+      "source_file": "whisper.wav",
+      "duration": 8.34,
+      "rms_db": -18.88
+    },
+    {
+      "id": 215,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_023.wav",
+      "filename": "txshd_whisper_023.wav",
+      "source_file": "whisper.wav",
+      "duration": 8.38,
+      "rms_db": -17.02
+    },
+    {
+      "id": 216,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_024.wav",
+      "filename": "txshd_whisper_024.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.84,
+      "rms_db": -17.13
+    },
+    {
+      "id": 217,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_025.wav",
+      "filename": "txshd_whisper_025.wav",
+      "source_file": "whisper.wav",
+      "duration": 7.82,
+      "rms_db": -16.65
+    },
+    {
+      "id": 218,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_026.wav",
+      "filename": "txshd_whisper_026.wav",
+      "source_file": "whisper.wav",
+      "duration": 3.12,
+      "rms_db": -18.42
+    },
+    {
+      "id": 219,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_027.wav",
+      "filename": "txshd_whisper_027.wav",
+      "source_file": "whisper.wav",
+      "duration": 3.2,
+      "rms_db": -17.58
+    },
+    {
+      "id": 220,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_028.wav",
+      "filename": "txshd_whisper_028.wav",
+      "source_file": "whisper.wav",
+      "duration": 10.46,
+      "rms_db": -17.48
+    },
+    {
+      "id": 221,
+      "style": "whisper",
+      "style_prompt": "whisper, soft breathy voice, tense, mysterious, slow",
+      "style_prompt_variants": [
+        "whisper, soft breathy voice, tense, mysterious, slow",
+        "quiet suspenseful whisper, close mic, eerie secretive tone",
+        "hushed tense voice, low volume, dramatic suspense"
+      ],
+      "audio": "wavs/txshd_whisper_029.wav",
+      "filename": "txshd_whisper_029.wav",
+      "source_file": "whisper.wav",
+      "duration": 5.74,
+      "rms_db": -18.67
+    }
+  ],
+  "zip_size_mb": 43.52
+}

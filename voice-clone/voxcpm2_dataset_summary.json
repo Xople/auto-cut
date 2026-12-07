@@ -1,0 +1,1412 @@
+{
+  "dataset_type": "VoxCPM2 (16kHz mono PCM16 AudioVAE V2 encoder input -> 48kHz studio decoder output)",
+  "speaker": "txshd",
+  "language": "id",
+  "source_recordings_used": 27,
+  "synthetic_recordings_skipped": [
+    "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Angry Birds\\#audio.wav",
+    "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Cuphead\\#audio.wav",
+    "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Doom Bisa Main di mana aja\\#audio.wav",
+    "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Simbol Button di PS ada Artinya\\#audio.wav",
+    "D:\\Videos\\TxShd\\Content\\SHORTS\\2026\\September\\Tamagochi\\#audio.wav"
+  ],
+  "clip_count": 170,
+  "total_sec": 1182.48,
+  "total_min": 19.71,
+  "duration_stats_sec": {
+    "min": 1.91,
+    "median": 7.07,
+    "mean": 6.96,
+    "max": 11.45
+  },
+  "sample_rate": 16000,
+  "output_sample_rate": 48000,
+  "channels": 1,
+  "reference_clips": [
+    {
+      "ref_file": "ref_clips/ref_01_txshd_0110_kabut_silent_hill_06.wav",
+      "source_clip": "txshd_0110_kabut_silent_hill_06.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 5.88,
+      "rms_db": -19.2
+    },
+    {
+      "ref_file": "ref_clips/ref_02_txshd_0002_game_simulator_yang_gak_perlu_dimainin_02.wav",
+      "source_clip": "txshd_0002_game_simulator_yang_gak_perlu_dimainin_02.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 5.82,
+      "rms_db": -19.2
+    },
+    {
+      "ref_file": "ref_clips/ref_03_txshd_0046_among_us_04.wav",
+      "source_clip": "txshd_0046_among_us_04.wav",
+      "episode": "Among Us",
+      "duration": 6.988,
+      "rms_db": -19.2
+    }
+  ],
+  "zip_path": "d:\\Dev\\.Projects\\AutoCut\\voice-clone\\txshd_voxcpm2_dataset.zip",
+  "clips": [
+    {
+      "id": 1,
+      "audio": "wavs/txshd_0001_game_simulator_yang_gak_perlu_dimainin_01.wav",
+      "filename": "txshd_0001_game_simulator_yang_gak_perlu_dimainin_01.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 6.217,
+      "rms_db": -19.8
+    },
+    {
+      "id": 2,
+      "audio": "wavs/txshd_0002_game_simulator_yang_gak_perlu_dimainin_02.wav",
+      "filename": "txshd_0002_game_simulator_yang_gak_perlu_dimainin_02.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 5.82,
+      "rms_db": -19.2
+    },
+    {
+      "id": 3,
+      "audio": "wavs/txshd_0003_game_simulator_yang_gak_perlu_dimainin_03.wav",
+      "filename": "txshd_0003_game_simulator_yang_gak_perlu_dimainin_03.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 6.128,
+      "rms_db": -20.6
+    },
+    {
+      "id": 4,
+      "audio": "wavs/txshd_0004_game_simulator_yang_gak_perlu_dimainin_04.wav",
+      "filename": "txshd_0004_game_simulator_yang_gak_perlu_dimainin_04.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 6.769,
+      "rms_db": -19.1
+    },
+    {
+      "id": 5,
+      "audio": "wavs/txshd_0005_game_simulator_yang_gak_perlu_dimainin_05.wav",
+      "filename": "txshd_0005_game_simulator_yang_gak_perlu_dimainin_05.wav",
+      "episode": "Game Simulator Yang Gak Perlu dimainin",
+      "duration": 6.656,
+      "rms_db": -21.0
+    },
+    {
+      "id": 6,
+      "audio": "wavs/txshd_0006_beda_ppsspp_gold_sama_enggak_01.wav",
+      "filename": "txshd_0006_beda_ppsspp_gold_sama_enggak_01.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 4.929,
+      "rms_db": -19.2
+    },
+    {
+      "id": 7,
+      "audio": "wavs/txshd_0007_beda_ppsspp_gold_sama_enggak_02.wav",
+      "filename": "txshd_0007_beda_ppsspp_gold_sama_enggak_02.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 4.969,
+      "rms_db": -18.9
+    },
+    {
+      "id": 8,
+      "audio": "wavs/txshd_0008_beda_ppsspp_gold_sama_enggak_03.wav",
+      "filename": "txshd_0008_beda_ppsspp_gold_sama_enggak_03.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 4.166,
+      "rms_db": -18.1
+    },
+    {
+      "id": 9,
+      "audio": "wavs/txshd_0009_beda_ppsspp_gold_sama_enggak_04.wav",
+      "filename": "txshd_0009_beda_ppsspp_gold_sama_enggak_04.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 4.932,
+      "rms_db": -19.7
+    },
+    {
+      "id": 10,
+      "audio": "wavs/txshd_0010_beda_ppsspp_gold_sama_enggak_05.wav",
+      "filename": "txshd_0010_beda_ppsspp_gold_sama_enggak_05.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 7.93,
+      "rms_db": -18.2
+    },
+    {
+      "id": 11,
+      "audio": "wavs/txshd_0011_beda_ppsspp_gold_sama_enggak_06.wav",
+      "filename": "txshd_0011_beda_ppsspp_gold_sama_enggak_06.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 6.166,
+      "rms_db": -17.6
+    },
+    {
+      "id": 12,
+      "audio": "wavs/txshd_0012_beda_ppsspp_gold_sama_enggak_07.wav",
+      "filename": "txshd_0012_beda_ppsspp_gold_sama_enggak_07.wav",
+      "episode": "beda ppsspp gold sama enggak",
+      "duration": 3.029,
+      "rms_db": -20.1
+    },
+    {
+      "id": 13,
+      "audio": "wavs/txshd_0013_3_game_asik_buat_mabar_1_01.wav",
+      "filename": "txshd_0013_3_game_asik_buat_mabar_1_01.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 10.148,
+      "rms_db": -19.7
+    },
+    {
+      "id": 14,
+      "audio": "wavs/txshd_0014_3_game_asik_buat_mabar_1_02.wav",
+      "filename": "txshd_0014_3_game_asik_buat_mabar_1_02.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 3.331,
+      "rms_db": -19.2
+    },
+    {
+      "id": 15,
+      "audio": "wavs/txshd_0015_3_game_asik_buat_mabar_1_03.wav",
+      "filename": "txshd_0015_3_game_asik_buat_mabar_1_03.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 10.871,
+      "rms_db": -19.2
+    },
+    {
+      "id": 16,
+      "audio": "wavs/txshd_0016_3_game_asik_buat_mabar_1_04.wav",
+      "filename": "txshd_0016_3_game_asik_buat_mabar_1_04.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 3.05,
+      "rms_db": -20.8
+    },
+    {
+      "id": 17,
+      "audio": "wavs/txshd_0017_3_game_asik_buat_mabar_1_05.wav",
+      "filename": "txshd_0017_3_game_asik_buat_mabar_1_05.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 8.636,
+      "rms_db": -19.7
+    },
+    {
+      "id": 18,
+      "audio": "wavs/txshd_0018_3_game_asik_buat_mabar_1_06.wav",
+      "filename": "txshd_0018_3_game_asik_buat_mabar_1_06.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 6.872,
+      "rms_db": -18.8
+    },
+    {
+      "id": 19,
+      "audio": "wavs/txshd_0019_3_game_asik_buat_mabar_1_07.wav",
+      "filename": "txshd_0019_3_game_asik_buat_mabar_1_07.wav",
+      "episode": "3 Game Asik Buat Mabar #1",
+      "duration": 3.081,
+      "rms_db": -17.2
+    },
+    {
+      "id": 20,
+      "audio": "wavs/txshd_0020_excel_esports_01.wav",
+      "filename": "txshd_0020_excel_esports_01.wav",
+      "episode": "Excel Esports",
+      "duration": 3.498,
+      "rms_db": -19.0
+    },
+    {
+      "id": 21,
+      "audio": "wavs/txshd_0021_excel_esports_02.wav",
+      "filename": "txshd_0021_excel_esports_02.wav",
+      "episode": "Excel Esports",
+      "duration": 8.794,
+      "rms_db": -19.1
+    },
+    {
+      "id": 22,
+      "audio": "wavs/txshd_0022_excel_esports_03.wav",
+      "filename": "txshd_0022_excel_esports_03.wav",
+      "episode": "Excel Esports",
+      "duration": 9.82,
+      "rms_db": -20.0
+    },
+    {
+      "id": 23,
+      "audio": "wavs/txshd_0023_excel_esports_04.wav",
+      "filename": "txshd_0023_excel_esports_04.wav",
+      "episode": "Excel Esports",
+      "duration": 5.803,
+      "rms_db": -17.7
+    },
+    {
+      "id": 24,
+      "audio": "wavs/txshd_0024_excel_esports_05.wav",
+      "filename": "txshd_0024_excel_esports_05.wav",
+      "episode": "Excel Esports",
+      "duration": 6.486,
+      "rms_db": -17.9
+    },
+    {
+      "id": 25,
+      "audio": "wavs/txshd_0025_excel_esports_06.wav",
+      "filename": "txshd_0025_excel_esports_06.wav",
+      "episode": "Excel Esports",
+      "duration": 4.685,
+      "rms_db": -19.9
+    },
+    {
+      "id": 26,
+      "audio": "wavs/txshd_0026_god_hand_gak_ada_lanjutannya_01.wav",
+      "filename": "txshd_0026_god_hand_gak_ada_lanjutannya_01.wav",
+      "episode": "God Hand Gak Ada Lanjutannya",
+      "duration": 8.045,
+      "rms_db": -19.5
+    },
+    {
+      "id": 27,
+      "audio": "wavs/txshd_0027_god_hand_gak_ada_lanjutannya_02.wav",
+      "filename": "txshd_0027_god_hand_gak_ada_lanjutannya_02.wav",
+      "episode": "God Hand Gak Ada Lanjutannya",
+      "duration": 10.151,
+      "rms_db": -19.3
+    },
+    {
+      "id": 28,
+      "audio": "wavs/txshd_0028_god_hand_gak_ada_lanjutannya_03.wav",
+      "filename": "txshd_0028_god_hand_gak_ada_lanjutannya_03.wav",
+      "episode": "God Hand Gak Ada Lanjutannya",
+      "duration": 8.729,
+      "rms_db": -19.3
+    },
+    {
+      "id": 29,
+      "audio": "wavs/txshd_0029_god_hand_gak_ada_lanjutannya_04.wav",
+      "filename": "txshd_0029_god_hand_gak_ada_lanjutannya_04.wav",
+      "episode": "God Hand Gak Ada Lanjutannya",
+      "duration": 8.077,
+      "rms_db": -18.1
+    },
+    {
+      "id": 30,
+      "audio": "wavs/txshd_0030_god_hand_gak_ada_lanjutannya_05.wav",
+      "filename": "txshd_0030_god_hand_gak_ada_lanjutannya_05.wav",
+      "episode": "God Hand Gak Ada Lanjutannya",
+      "duration": 7.078,
+      "rms_db": -17.5
+    },
+    {
+      "id": 31,
+      "audio": "wavs/txshd_0031_paddle_paddle_paddle_01.wav",
+      "filename": "txshd_0031_paddle_paddle_paddle_01.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 4.317,
+      "rms_db": -19.0
+    },
+    {
+      "id": 32,
+      "audio": "wavs/txshd_0032_paddle_paddle_paddle_02.wav",
+      "filename": "txshd_0032_paddle_paddle_paddle_02.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 4.257,
+      "rms_db": -18.3
+    },
+    {
+      "id": 33,
+      "audio": "wavs/txshd_0033_paddle_paddle_paddle_03.wav",
+      "filename": "txshd_0033_paddle_paddle_paddle_03.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 6.165,
+      "rms_db": -18.8
+    },
+    {
+      "id": 34,
+      "audio": "wavs/txshd_0034_paddle_paddle_paddle_04.wav",
+      "filename": "txshd_0034_paddle_paddle_paddle_04.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 8.886,
+      "rms_db": -19.9
+    },
+    {
+      "id": 35,
+      "audio": "wavs/txshd_0035_paddle_paddle_paddle_05.wav",
+      "filename": "txshd_0035_paddle_paddle_paddle_05.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 7.211,
+      "rms_db": -19.7
+    },
+    {
+      "id": 36,
+      "audio": "wavs/txshd_0036_paddle_paddle_paddle_06.wav",
+      "filename": "txshd_0036_paddle_paddle_paddle_06.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 7.43,
+      "rms_db": -18.0
+    },
+    {
+      "id": 37,
+      "audio": "wavs/txshd_0037_paddle_paddle_paddle_07.wav",
+      "filename": "txshd_0037_paddle_paddle_paddle_07.wav",
+      "episode": "Paddle paddle paddle",
+      "duration": 8.107,
+      "rms_db": -19.2
+    },
+    {
+      "id": 38,
+      "audio": "wavs/txshd_0038_stone_simulator_01.wav",
+      "filename": "txshd_0038_stone_simulator_01.wav",
+      "episode": "Stone Simulator",
+      "duration": 5.356,
+      "rms_db": -19.3
+    },
+    {
+      "id": 39,
+      "audio": "wavs/txshd_0039_stone_simulator_02.wav",
+      "filename": "txshd_0039_stone_simulator_02.wav",
+      "episode": "Stone Simulator",
+      "duration": 4.105,
+      "rms_db": -19.9
+    },
+    {
+      "id": 40,
+      "audio": "wavs/txshd_0040_stone_simulator_03.wav",
+      "filename": "txshd_0040_stone_simulator_03.wav",
+      "episode": "Stone Simulator",
+      "duration": 6.493,
+      "rms_db": -20.5
+    },
+    {
+      "id": 41,
+      "audio": "wavs/txshd_0041_stone_simulator_04.wav",
+      "filename": "txshd_0041_stone_simulator_04.wav",
+      "episode": "Stone Simulator",
+      "duration": 8.102,
+      "rms_db": -20.2
+    },
+    {
+      "id": 42,
+      "audio": "wavs/txshd_0042_stone_simulator_05.wav",
+      "filename": "txshd_0042_stone_simulator_05.wav",
+      "episode": "Stone Simulator",
+      "duration": 6.43,
+      "rms_db": -18.9
+    },
+    {
+      "id": 43,
+      "audio": "wavs/txshd_0043_among_us_01.wav",
+      "filename": "txshd_0043_among_us_01.wav",
+      "episode": "Among Us",
+      "duration": 11.203,
+      "rms_db": -19.6
+    },
+    {
+      "id": 44,
+      "audio": "wavs/txshd_0044_among_us_02.wav",
+      "filename": "txshd_0044_among_us_02.wav",
+      "episode": "Among Us",
+      "duration": 3.046,
+      "rms_db": -17.4
+    },
+    {
+      "id": 45,
+      "audio": "wavs/txshd_0045_among_us_03.wav",
+      "filename": "txshd_0045_among_us_03.wav",
+      "episode": "Among Us",
+      "duration": 8.604,
+      "rms_db": -19.1
+    },
+    {
+      "id": 46,
+      "audio": "wavs/txshd_0046_among_us_04.wav",
+      "filename": "txshd_0046_among_us_04.wav",
+      "episode": "Among Us",
+      "duration": 6.988,
+      "rms_db": -19.2
+    },
+    {
+      "id": 47,
+      "audio": "wavs/txshd_0047_among_us_05.wav",
+      "filename": "txshd_0047_among_us_05.wav",
+      "episode": "Among Us",
+      "duration": 8.605,
+      "rms_db": -18.3
+    },
+    {
+      "id": 48,
+      "audio": "wavs/txshd_0048_among_us_06.wav",
+      "filename": "txshd_0048_among_us_06.wav",
+      "episode": "Among Us",
+      "duration": 4.99,
+      "rms_db": -20.0
+    },
+    {
+      "id": 49,
+      "audio": "wavs/txshd_0049_drama_fortnite_01.wav",
+      "filename": "txshd_0049_drama_fortnite_01.wav",
+      "episode": "Drama Fortnite",
+      "duration": 5.107,
+      "rms_db": -19.9
+    },
+    {
+      "id": 50,
+      "audio": "wavs/txshd_0050_drama_fortnite_02.wav",
+      "filename": "txshd_0050_drama_fortnite_02.wav",
+      "episode": "Drama Fortnite",
+      "duration": 5.84,
+      "rms_db": -18.6
+    },
+    {
+      "id": 51,
+      "audio": "wavs/txshd_0051_drama_fortnite_03.wav",
+      "filename": "txshd_0051_drama_fortnite_03.wav",
+      "episode": "Drama Fortnite",
+      "duration": 8.389,
+      "rms_db": -18.2
+    },
+    {
+      "id": 52,
+      "audio": "wavs/txshd_0052_drama_fortnite_04.wav",
+      "filename": "txshd_0052_drama_fortnite_04.wav",
+      "episode": "Drama Fortnite",
+      "duration": 9.185,
+      "rms_db": -19.2
+    },
+    {
+      "id": 53,
+      "audio": "wavs/txshd_0053_drama_fortnite_05.wav",
+      "filename": "txshd_0053_drama_fortnite_05.wav",
+      "episode": "Drama Fortnite",
+      "duration": 9.001,
+      "rms_db": -18.3
+    },
+    {
+      "id": 54,
+      "audio": "wavs/txshd_0054_drama_fortnite_06.wav",
+      "filename": "txshd_0054_drama_fortnite_06.wav",
+      "episode": "Drama Fortnite",
+      "duration": 3.304,
+      "rms_db": -21.3
+    },
+    {
+      "id": 55,
+      "audio": "wavs/txshd_0055_esport_hadiah_majalah_01.wav",
+      "filename": "txshd_0055_esport_hadiah_majalah_01.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 3.788,
+      "rms_db": -18.5
+    },
+    {
+      "id": 56,
+      "audio": "wavs/txshd_0056_esport_hadiah_majalah_02.wav",
+      "filename": "txshd_0056_esport_hadiah_majalah_02.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 9.53,
+      "rms_db": -18.9
+    },
+    {
+      "id": 57,
+      "audio": "wavs/txshd_0057_esport_hadiah_majalah_03.wav",
+      "filename": "txshd_0057_esport_hadiah_majalah_03.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 9.971,
+      "rms_db": -19.3
+    },
+    {
+      "id": 58,
+      "audio": "wavs/txshd_0058_esport_hadiah_majalah_04.wav",
+      "filename": "txshd_0058_esport_hadiah_majalah_04.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 8.967,
+      "rms_db": -18.9
+    },
+    {
+      "id": 59,
+      "audio": "wavs/txshd_0059_esport_hadiah_majalah_05.wav",
+      "filename": "txshd_0059_esport_hadiah_majalah_05.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 8.064,
+      "rms_db": -21.0
+    },
+    {
+      "id": 60,
+      "audio": "wavs/txshd_0060_esport_hadiah_majalah_06.wav",
+      "filename": "txshd_0060_esport_hadiah_majalah_06.wav",
+      "episode": "Esport Hadiah Majalah",
+      "duration": 5.049,
+      "rms_db": -19.6
+    },
+    {
+      "id": 61,
+      "audio": "wavs/txshd_0061_flappy_bird_01.wav",
+      "filename": "txshd_0061_flappy_bird_01.wav",
+      "episode": "Flappy Bird",
+      "duration": 3.406,
+      "rms_db": -18.6
+    },
+    {
+      "id": 62,
+      "audio": "wavs/txshd_0062_flappy_bird_02.wav",
+      "filename": "txshd_0062_flappy_bird_02.wav",
+      "episode": "Flappy Bird",
+      "duration": 10.679,
+      "rms_db": -19.1
+    },
+    {
+      "id": 63,
+      "audio": "wavs/txshd_0063_flappy_bird_03.wav",
+      "filename": "txshd_0063_flappy_bird_03.wav",
+      "episode": "Flappy Bird",
+      "duration": 6.923,
+      "rms_db": -20.1
+    },
+    {
+      "id": 64,
+      "audio": "wavs/txshd_0064_flappy_bird_04.wav",
+      "filename": "txshd_0064_flappy_bird_04.wav",
+      "episode": "Flappy Bird",
+      "duration": 5.618,
+      "rms_db": -19.3
+    },
+    {
+      "id": 65,
+      "audio": "wavs/txshd_0065_flappy_bird_05.wav",
+      "filename": "txshd_0065_flappy_bird_05.wav",
+      "episode": "Flappy Bird",
+      "duration": 4.298,
+      "rms_db": -18.5
+    },
+    {
+      "id": 66,
+      "audio": "wavs/txshd_0066_flappy_bird_06.wav",
+      "filename": "txshd_0066_flappy_bird_06.wav",
+      "episode": "Flappy Bird",
+      "duration": 5.483,
+      "rms_db": -21.1
+    },
+    {
+      "id": 67,
+      "audio": "wavs/txshd_0067_flappy_bird_07.wav",
+      "filename": "txshd_0067_flappy_bird_07.wav",
+      "episode": "Flappy Bird",
+      "duration": 10.249,
+      "rms_db": -20.8
+    },
+    {
+      "id": 68,
+      "audio": "wavs/txshd_0068_game_atari_banyak_dibuang_01.wav",
+      "filename": "txshd_0068_game_atari_banyak_dibuang_01.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 3.374,
+      "rms_db": -18.4
+    },
+    {
+      "id": 69,
+      "audio": "wavs/txshd_0069_game_atari_banyak_dibuang_02.wav",
+      "filename": "txshd_0069_game_atari_banyak_dibuang_02.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 11.452,
+      "rms_db": -20.0
+    },
+    {
+      "id": 70,
+      "audio": "wavs/txshd_0070_game_atari_banyak_dibuang_03.wav",
+      "filename": "txshd_0070_game_atari_banyak_dibuang_03.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 10.707,
+      "rms_db": -18.7
+    },
+    {
+      "id": 71,
+      "audio": "wavs/txshd_0071_game_atari_banyak_dibuang_04.wav",
+      "filename": "txshd_0071_game_atari_banyak_dibuang_04.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 5.949,
+      "rms_db": -17.3
+    },
+    {
+      "id": 72,
+      "audio": "wavs/txshd_0072_game_atari_banyak_dibuang_05.wav",
+      "filename": "txshd_0072_game_atari_banyak_dibuang_05.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 7.796,
+      "rms_db": -19.6
+    },
+    {
+      "id": 73,
+      "audio": "wavs/txshd_0073_game_atari_banyak_dibuang_06.wav",
+      "filename": "txshd_0073_game_atari_banyak_dibuang_06.wav",
+      "episode": "Game Atari Banyak Dibuang",
+      "duration": 4.274,
+      "rms_db": -17.3
+    },
+    {
+      "id": 74,
+      "audio": "wavs/txshd_0074_gamechops_01.wav",
+      "filename": "txshd_0074_gamechops_01.wav",
+      "episode": "Gamechops",
+      "duration": 10.199,
+      "rms_db": -19.6
+    },
+    {
+      "id": 75,
+      "audio": "wavs/txshd_0075_gamechops_02.wav",
+      "filename": "txshd_0075_gamechops_02.wav",
+      "episode": "Gamechops",
+      "duration": 6.83,
+      "rms_db": -18.6
+    },
+    {
+      "id": 76,
+      "audio": "wavs/txshd_0076_gamechops_03.wav",
+      "filename": "txshd_0076_gamechops_03.wav",
+      "episode": "Gamechops",
+      "duration": 7.058,
+      "rms_db": -18.6
+    },
+    {
+      "id": 77,
+      "audio": "wavs/txshd_0077_gamechops_04.wav",
+      "filename": "txshd_0077_gamechops_04.wav",
+      "episode": "Gamechops",
+      "duration": 5.711,
+      "rms_db": -19.9
+    },
+    {
+      "id": 78,
+      "audio": "wavs/txshd_0078_gamechops_05.wav",
+      "filename": "txshd_0078_gamechops_05.wav",
+      "episode": "Gamechops",
+      "duration": 7.917,
+      "rms_db": -18.8
+    },
+    {
+      "id": 79,
+      "audio": "wavs/txshd_0079_gamechops_06.wav",
+      "filename": "txshd_0079_gamechops_06.wav",
+      "episode": "Gamechops",
+      "duration": 9.216,
+      "rms_db": -18.3
+    },
+    {
+      "id": 80,
+      "audio": "wavs/txshd_0080_gamechops_07.wav",
+      "filename": "txshd_0080_gamechops_07.wav",
+      "episode": "Gamechops",
+      "duration": 4.842,
+      "rms_db": -18.5
+    },
+    {
+      "id": 81,
+      "audio": "wavs/txshd_0081_getting_over_it_01.wav",
+      "filename": "txshd_0081_getting_over_it_01.wav",
+      "episode": "Getting Over It",
+      "duration": 5.598,
+      "rms_db": -18.8
+    },
+    {
+      "id": 82,
+      "audio": "wavs/txshd_0082_getting_over_it_02.wav",
+      "filename": "txshd_0082_getting_over_it_02.wav",
+      "episode": "Getting Over It",
+      "duration": 7.78,
+      "rms_db": -21.6
+    },
+    {
+      "id": 83,
+      "audio": "wavs/txshd_0083_getting_over_it_03.wav",
+      "filename": "txshd_0083_getting_over_it_03.wav",
+      "episode": "Getting Over It",
+      "duration": 7.364,
+      "rms_db": -20.4
+    },
+    {
+      "id": 84,
+      "audio": "wavs/txshd_0084_getting_over_it_04.wav",
+      "filename": "txshd_0084_getting_over_it_04.wav",
+      "episode": "Getting Over It",
+      "duration": 8.239,
+      "rms_db": -22.1
+    },
+    {
+      "id": 85,
+      "audio": "wavs/txshd_0085_getting_over_it_05.wav",
+      "filename": "txshd_0085_getting_over_it_05.wav",
+      "episode": "Getting Over It",
+      "duration": 4.222,
+      "rms_db": -22.6
+    },
+    {
+      "id": 86,
+      "audio": "wavs/txshd_0086_getting_over_it_06.wav",
+      "filename": "txshd_0086_getting_over_it_06.wav",
+      "episode": "Getting Over It",
+      "duration": 7.374,
+      "rms_db": -20.1
+    },
+    {
+      "id": 87,
+      "audio": "wavs/txshd_0087_hadiah_ti_40_juta_dollar_01.wav",
+      "filename": "txshd_0087_hadiah_ti_40_juta_dollar_01.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 5.491,
+      "rms_db": -18.9
+    },
+    {
+      "id": 88,
+      "audio": "wavs/txshd_0088_hadiah_ti_40_juta_dollar_02.wav",
+      "filename": "txshd_0088_hadiah_ti_40_juta_dollar_02.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 10.101,
+      "rms_db": -21.1
+    },
+    {
+      "id": 89,
+      "audio": "wavs/txshd_0089_hadiah_ti_40_juta_dollar_03.wav",
+      "filename": "txshd_0089_hadiah_ti_40_juta_dollar_03.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 8.269,
+      "rms_db": -21.1
+    },
+    {
+      "id": 90,
+      "audio": "wavs/txshd_0090_hadiah_ti_40_juta_dollar_04.wav",
+      "filename": "txshd_0090_hadiah_ti_40_juta_dollar_04.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 8.236,
+      "rms_db": -21.9
+    },
+    {
+      "id": 91,
+      "audio": "wavs/txshd_0091_hadiah_ti_40_juta_dollar_05.wav",
+      "filename": "txshd_0091_hadiah_ti_40_juta_dollar_05.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 7.875,
+      "rms_db": -21.8
+    },
+    {
+      "id": 92,
+      "audio": "wavs/txshd_0092_hadiah_ti_40_juta_dollar_06.wav",
+      "filename": "txshd_0092_hadiah_ti_40_juta_dollar_06.wav",
+      "episode": "Hadiah TI 40 Juta Dollar",
+      "duration": 11.016,
+      "rms_db": -21.6
+    },
+    {
+      "id": 93,
+      "audio": "wavs/txshd_0093_harvest_moon_dan_story_of_seasons_01.wav",
+      "filename": "txshd_0093_harvest_moon_dan_story_of_seasons_01.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 7.756,
+      "rms_db": -18.8
+    },
+    {
+      "id": 94,
+      "audio": "wavs/txshd_0094_harvest_moon_dan_story_of_seasons_02.wav",
+      "filename": "txshd_0094_harvest_moon_dan_story_of_seasons_02.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 4.208,
+      "rms_db": -19.5
+    },
+    {
+      "id": 95,
+      "audio": "wavs/txshd_0095_harvest_moon_dan_story_of_seasons_03.wav",
+      "filename": "txshd_0095_harvest_moon_dan_story_of_seasons_03.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 5.287,
+      "rms_db": -19.1
+    },
+    {
+      "id": 96,
+      "audio": "wavs/txshd_0096_harvest_moon_dan_story_of_seasons_04.wav",
+      "filename": "txshd_0096_harvest_moon_dan_story_of_seasons_04.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 8.665,
+      "rms_db": -19.3
+    },
+    {
+      "id": 97,
+      "audio": "wavs/txshd_0097_harvest_moon_dan_story_of_seasons_05.wav",
+      "filename": "txshd_0097_harvest_moon_dan_story_of_seasons_05.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 10.159,
+      "rms_db": -18.0
+    },
+    {
+      "id": 98,
+      "audio": "wavs/txshd_0098_harvest_moon_dan_story_of_seasons_06.wav",
+      "filename": "txshd_0098_harvest_moon_dan_story_of_seasons_06.wav",
+      "episode": "Harvest Moon dan Story of Seasons",
+      "duration": 11.026,
+      "rms_db": -18.4
+    },
+    {
+      "id": 99,
+      "audio": "wavs/txshd_0099_hesoyam_gta_sa_01.wav",
+      "filename": "txshd_0099_hesoyam_gta_sa_01.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 1.906,
+      "rms_db": -18.0
+    },
+    {
+      "id": 100,
+      "audio": "wavs/txshd_0100_hesoyam_gta_sa_02.wav",
+      "filename": "txshd_0100_hesoyam_gta_sa_02.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 9.329,
+      "rms_db": -20.4
+    },
+    {
+      "id": 101,
+      "audio": "wavs/txshd_0101_hesoyam_gta_sa_03.wav",
+      "filename": "txshd_0101_hesoyam_gta_sa_03.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 5.403,
+      "rms_db": -17.9
+    },
+    {
+      "id": 102,
+      "audio": "wavs/txshd_0102_hesoyam_gta_sa_04.wav",
+      "filename": "txshd_0102_hesoyam_gta_sa_04.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 7.575,
+      "rms_db": -17.5
+    },
+    {
+      "id": 103,
+      "audio": "wavs/txshd_0103_hesoyam_gta_sa_05.wav",
+      "filename": "txshd_0103_hesoyam_gta_sa_05.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 7.305,
+      "rms_db": -20.0
+    },
+    {
+      "id": 104,
+      "audio": "wavs/txshd_0104_hesoyam_gta_sa_06.wav",
+      "filename": "txshd_0104_hesoyam_gta_sa_06.wav",
+      "episode": "Hesoyam GTA SA",
+      "duration": 10.314,
+      "rms_db": -19.0
+    },
+    {
+      "id": 105,
+      "audio": "wavs/txshd_0105_kabut_silent_hill_01.wav",
+      "filename": "txshd_0105_kabut_silent_hill_01.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 3.434,
+      "rms_db": -18.3
+    },
+    {
+      "id": 106,
+      "audio": "wavs/txshd_0106_kabut_silent_hill_02.wav",
+      "filename": "txshd_0106_kabut_silent_hill_02.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 11.309,
+      "rms_db": -20.0
+    },
+    {
+      "id": 107,
+      "audio": "wavs/txshd_0107_kabut_silent_hill_03.wav",
+      "filename": "txshd_0107_kabut_silent_hill_03.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 7.179,
+      "rms_db": -20.0
+    },
+    {
+      "id": 108,
+      "audio": "wavs/txshd_0108_kabut_silent_hill_04.wav",
+      "filename": "txshd_0108_kabut_silent_hill_04.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 7.281,
+      "rms_db": -20.8
+    },
+    {
+      "id": 109,
+      "audio": "wavs/txshd_0109_kabut_silent_hill_05.wav",
+      "filename": "txshd_0109_kabut_silent_hill_05.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 7.908,
+      "rms_db": -19.0
+    },
+    {
+      "id": 110,
+      "audio": "wavs/txshd_0110_kabut_silent_hill_06.wav",
+      "filename": "txshd_0110_kabut_silent_hill_06.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 5.88,
+      "rms_db": -19.2
+    },
+    {
+      "id": 111,
+      "audio": "wavs/txshd_0111_kabut_silent_hill_07.wav",
+      "filename": "txshd_0111_kabut_silent_hill_07.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 6.97,
+      "rms_db": -19.3
+    },
+    {
+      "id": 112,
+      "audio": "wavs/txshd_0112_kabut_silent_hill_08.wav",
+      "filename": "txshd_0112_kabut_silent_hill_08.wav",
+      "episode": "Kabut Silent Hill",
+      "duration": 4.626,
+      "rms_db": -18.0
+    },
+    {
+      "id": 113,
+      "audio": "wavs/txshd_0113_konami_code_01.wav",
+      "filename": "txshd_0113_konami_code_01.wav",
+      "episode": "Konami Code",
+      "duration": 5.82,
+      "rms_db": -19.4
+    },
+    {
+      "id": 114,
+      "audio": "wavs/txshd_0114_konami_code_02.wav",
+      "filename": "txshd_0114_konami_code_02.wav",
+      "episode": "Konami Code",
+      "duration": 4.508,
+      "rms_db": -20.3
+    },
+    {
+      "id": 115,
+      "audio": "wavs/txshd_0115_konami_code_03.wav",
+      "filename": "txshd_0115_konami_code_03.wav",
+      "episode": "Konami Code",
+      "duration": 7.213,
+      "rms_db": -19.0
+    },
+    {
+      "id": 116,
+      "audio": "wavs/txshd_0116_konami_code_04.wav",
+      "filename": "txshd_0116_konami_code_04.wav",
+      "episode": "Konami Code",
+      "duration": 7.792,
+      "rms_db": -19.7
+    },
+    {
+      "id": 117,
+      "audio": "wavs/txshd_0117_konami_code_05.wav",
+      "filename": "txshd_0117_konami_code_05.wav",
+      "episode": "Konami Code",
+      "duration": 10.089,
+      "rms_db": -19.0
+    },
+    {
+      "id": 118,
+      "audio": "wavs/txshd_0118_konami_code_06.wav",
+      "filename": "txshd_0118_konami_code_06.wav",
+      "episode": "Konami Code",
+      "duration": 8.575,
+      "rms_db": -20.3
+    },
+    {
+      "id": 119,
+      "audio": "wavs/txshd_0119_konami_code_07.wav",
+      "filename": "txshd_0119_konami_code_07.wav",
+      "episode": "Konami Code",
+      "duration": 8.912,
+      "rms_db": -20.4
+    },
+    {
+      "id": 120,
+      "audio": "wavs/txshd_0120_konami_code_08.wav",
+      "filename": "txshd_0120_konami_code_08.wav",
+      "episode": "Konami Code",
+      "duration": 2.088,
+      "rms_db": -18.0
+    },
+    {
+      "id": 121,
+      "audio": "wavs/txshd_0121_kumis_mario_01.wav",
+      "filename": "txshd_0121_kumis_mario_01.wav",
+      "episode": "Kumis Mario",
+      "duration": 3.122,
+      "rms_db": -18.5
+    },
+    {
+      "id": 122,
+      "audio": "wavs/txshd_0122_kumis_mario_02.wav",
+      "filename": "txshd_0122_kumis_mario_02.wav",
+      "episode": "Kumis Mario",
+      "duration": 7.667,
+      "rms_db": -18.3
+    },
+    {
+      "id": 123,
+      "audio": "wavs/txshd_0123_kumis_mario_03.wav",
+      "filename": "txshd_0123_kumis_mario_03.wav",
+      "episode": "Kumis Mario",
+      "duration": 2.414,
+      "rms_db": -17.6
+    },
+    {
+      "id": 124,
+      "audio": "wavs/txshd_0124_kumis_mario_04.wav",
+      "filename": "txshd_0124_kumis_mario_04.wav",
+      "episode": "Kumis Mario",
+      "duration": 9.16,
+      "rms_db": -20.8
+    },
+    {
+      "id": 125,
+      "audio": "wavs/txshd_0125_kumis_mario_05.wav",
+      "filename": "txshd_0125_kumis_mario_05.wav",
+      "episode": "Kumis Mario",
+      "duration": 9.674,
+      "rms_db": -18.5
+    },
+    {
+      "id": 126,
+      "audio": "wavs/txshd_0126_kumis_mario_06.wav",
+      "filename": "txshd_0126_kumis_mario_06.wav",
+      "episode": "Kumis Mario",
+      "duration": 3.501,
+      "rms_db": -23.8
+    },
+    {
+      "id": 127,
+      "audio": "wavs/txshd_0127_ps_2_laku_banget_01.wav",
+      "filename": "txshd_0127_ps_2_laku_banget_01.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 10.596,
+      "rms_db": -19.6
+    },
+    {
+      "id": 128,
+      "audio": "wavs/txshd_0128_ps_2_laku_banget_02.wav",
+      "filename": "txshd_0128_ps_2_laku_banget_02.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 6.159,
+      "rms_db": -19.8
+    },
+    {
+      "id": 129,
+      "audio": "wavs/txshd_0129_ps_2_laku_banget_03.wav",
+      "filename": "txshd_0129_ps_2_laku_banget_03.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 6.088,
+      "rms_db": -19.0
+    },
+    {
+      "id": 130,
+      "audio": "wavs/txshd_0130_ps_2_laku_banget_04.wav",
+      "filename": "txshd_0130_ps_2_laku_banget_04.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 7.884,
+      "rms_db": -19.3
+    },
+    {
+      "id": 131,
+      "audio": "wavs/txshd_0131_ps_2_laku_banget_05.wav",
+      "filename": "txshd_0131_ps_2_laku_banget_05.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 8.187,
+      "rms_db": -19.8
+    },
+    {
+      "id": 132,
+      "audio": "wavs/txshd_0132_ps_2_laku_banget_06.wav",
+      "filename": "txshd_0132_ps_2_laku_banget_06.wav",
+      "episode": "PS 2 Laku Banget",
+      "duration": 7.564,
+      "rms_db": -21.9
+    },
+    {
+      "id": 133,
+      "audio": "wavs/txshd_0133_pac_man_gak_bisa_tamat_01.wav",
+      "filename": "txshd_0133_pac_man_gak_bisa_tamat_01.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 9.08,
+      "rms_db": -18.7
+    },
+    {
+      "id": 134,
+      "audio": "wavs/txshd_0134_pac_man_gak_bisa_tamat_02.wav",
+      "filename": "txshd_0134_pac_man_gak_bisa_tamat_02.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 9.419,
+      "rms_db": -18.9
+    },
+    {
+      "id": 135,
+      "audio": "wavs/txshd_0135_pac_man_gak_bisa_tamat_03.wav",
+      "filename": "txshd_0135_pac_man_gak_bisa_tamat_03.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 3.455,
+      "rms_db": -22.9
+    },
+    {
+      "id": 136,
+      "audio": "wavs/txshd_0136_pac_man_gak_bisa_tamat_04.wav",
+      "filename": "txshd_0136_pac_man_gak_bisa_tamat_04.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 11.212,
+      "rms_db": -18.6
+    },
+    {
+      "id": 137,
+      "audio": "wavs/txshd_0137_pac_man_gak_bisa_tamat_05.wav",
+      "filename": "txshd_0137_pac_man_gak_bisa_tamat_05.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 2.156,
+      "rms_db": -15.8
+    },
+    {
+      "id": 138,
+      "audio": "wavs/txshd_0138_pac_man_gak_bisa_tamat_06.wav",
+      "filename": "txshd_0138_pac_man_gak_bisa_tamat_06.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 8.048,
+      "rms_db": -19.5
+    },
+    {
+      "id": 139,
+      "audio": "wavs/txshd_0139_pac_man_gak_bisa_tamat_07.wav",
+      "filename": "txshd_0139_pac_man_gak_bisa_tamat_07.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 4.761,
+      "rms_db": -15.7
+    },
+    {
+      "id": 140,
+      "audio": "wavs/txshd_0140_pac_man_gak_bisa_tamat_08.wav",
+      "filename": "txshd_0140_pac_man_gak_bisa_tamat_08.wav",
+      "episode": "Pac man gak bisa tamat",
+      "duration": 2.293,
+      "rms_db": -16.9
+    },
+    {
+      "id": 141,
+      "audio": "wavs/txshd_0141_pelatih_tim_dota_2_playtime_01.wav",
+      "filename": "txshd_0141_pelatih_tim_dota_2_playtime_01.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 6.463,
+      "rms_db": -20.1
+    },
+    {
+      "id": 142,
+      "audio": "wavs/txshd_0142_pelatih_tim_dota_2_playtime_02.wav",
+      "filename": "txshd_0142_pelatih_tim_dota_2_playtime_02.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 7.639,
+      "rms_db": -20.8
+    },
+    {
+      "id": 143,
+      "audio": "wavs/txshd_0143_pelatih_tim_dota_2_playtime_03.wav",
+      "filename": "txshd_0143_pelatih_tim_dota_2_playtime_03.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 2.275,
+      "rms_db": -20.6
+    },
+    {
+      "id": 144,
+      "audio": "wavs/txshd_0144_pelatih_tim_dota_2_playtime_04.wav",
+      "filename": "txshd_0144_pelatih_tim_dota_2_playtime_04.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 9.052,
+      "rms_db": -17.4
+    },
+    {
+      "id": 145,
+      "audio": "wavs/txshd_0145_pelatih_tim_dota_2_playtime_05.wav",
+      "filename": "txshd_0145_pelatih_tim_dota_2_playtime_05.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 10.443,
+      "rms_db": -18.3
+    },
+    {
+      "id": 146,
+      "audio": "wavs/txshd_0146_pelatih_tim_dota_2_playtime_06.wav",
+      "filename": "txshd_0146_pelatih_tim_dota_2_playtime_06.wav",
+      "episode": "Pelatih Tim Dota 2 Playtime",
+      "duration": 5.694,
+      "rms_db": -17.7
+    },
+    {
+      "id": 147,
+      "audio": "wavs/txshd_0147_snake_game_hp_jadul_01.wav",
+      "filename": "txshd_0147_snake_game_hp_jadul_01.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 10.268,
+      "rms_db": -18.2
+    },
+    {
+      "id": 148,
+      "audio": "wavs/txshd_0148_snake_game_hp_jadul_02.wav",
+      "filename": "txshd_0148_snake_game_hp_jadul_02.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 6.964,
+      "rms_db": -18.0
+    },
+    {
+      "id": 149,
+      "audio": "wavs/txshd_0149_snake_game_hp_jadul_03.wav",
+      "filename": "txshd_0149_snake_game_hp_jadul_03.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 4.893,
+      "rms_db": -20.4
+    },
+    {
+      "id": 150,
+      "audio": "wavs/txshd_0150_snake_game_hp_jadul_04.wav",
+      "filename": "txshd_0150_snake_game_hp_jadul_04.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 7.362,
+      "rms_db": -19.2
+    },
+    {
+      "id": 151,
+      "audio": "wavs/txshd_0151_snake_game_hp_jadul_05.wav",
+      "filename": "txshd_0151_snake_game_hp_jadul_05.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 7.601,
+      "rms_db": -20.2
+    },
+    {
+      "id": 152,
+      "audio": "wavs/txshd_0152_snake_game_hp_jadul_06.wav",
+      "filename": "txshd_0152_snake_game_hp_jadul_06.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 5.824,
+      "rms_db": -17.9
+    },
+    {
+      "id": 153,
+      "audio": "wavs/txshd_0153_snake_game_hp_jadul_07.wav",
+      "filename": "txshd_0153_snake_game_hp_jadul_07.wav",
+      "episode": "Snake Game Hp Jadul",
+      "duration": 4.809,
+      "rms_db": -19.2
+    },
+    {
+      "id": 154,
+      "audio": "wavs/txshd_0154_tetris_01.wav",
+      "filename": "txshd_0154_tetris_01.wav",
+      "episode": "Tetris",
+      "duration": 3.328,
+      "rms_db": -18.7
+    },
+    {
+      "id": 155,
+      "audio": "wavs/txshd_0155_tetris_02.wav",
+      "filename": "txshd_0155_tetris_02.wav",
+      "episode": "Tetris",
+      "duration": 8.767,
+      "rms_db": -19.9
+    },
+    {
+      "id": 156,
+      "audio": "wavs/txshd_0156_tetris_03.wav",
+      "filename": "txshd_0156_tetris_03.wav",
+      "episode": "Tetris",
+      "duration": 6.616,
+      "rms_db": -17.7
+    },
+    {
+      "id": 157,
+      "audio": "wavs/txshd_0157_tetris_04.wav",
+      "filename": "txshd_0157_tetris_04.wav",
+      "episode": "Tetris",
+      "duration": 7.929,
+      "rms_db": -18.5
+    },
+    {
+      "id": 158,
+      "audio": "wavs/txshd_0158_tetris_05.wav",
+      "filename": "txshd_0158_tetris_05.wav",
+      "episode": "Tetris",
+      "duration": 9.699,
+      "rms_db": -19.3
+    },
+    {
+      "id": 159,
+      "audio": "wavs/txshd_0159_tetris_06.wav",
+      "filename": "txshd_0159_tetris_06.wav",
+      "episode": "Tetris",
+      "duration": 10.529,
+      "rms_db": -18.9
+    },
+    {
+      "id": 160,
+      "audio": "wavs/txshd_0160_undertale_01.wav",
+      "filename": "txshd_0160_undertale_01.wav",
+      "episode": "Undertale",
+      "duration": 8.85,
+      "rms_db": -19.4
+    },
+    {
+      "id": 161,
+      "audio": "wavs/txshd_0161_undertale_02.wav",
+      "filename": "txshd_0161_undertale_02.wav",
+      "episode": "Undertale",
+      "duration": 10.053,
+      "rms_db": -17.6
+    },
+    {
+      "id": 162,
+      "audio": "wavs/txshd_0162_undertale_03.wav",
+      "filename": "txshd_0162_undertale_03.wav",
+      "episode": "Undertale",
+      "duration": 6.894,
+      "rms_db": -17.9
+    },
+    {
+      "id": 163,
+      "audio": "wavs/txshd_0163_undertale_04.wav",
+      "filename": "txshd_0163_undertale_04.wav",
+      "episode": "Undertale",
+      "duration": 6.549,
+      "rms_db": -20.6
+    },
+    {
+      "id": 164,
+      "audio": "wavs/txshd_0164_undertale_05.wav",
+      "filename": "txshd_0164_undertale_05.wav",
+      "episode": "Undertale",
+      "duration": 6.963,
+      "rms_db": -22.9
+    },
+    {
+      "id": 165,
+      "audio": "wavs/txshd_0165_vtuber_fefe_01.wav",
+      "filename": "txshd_0165_vtuber_fefe_01.wav",
+      "episode": "VTuber Fefe",
+      "duration": 5.452,
+      "rms_db": -18.7
+    },
+    {
+      "id": 166,
+      "audio": "wavs/txshd_0166_vtuber_fefe_02.wav",
+      "filename": "txshd_0166_vtuber_fefe_02.wav",
+      "episode": "VTuber Fefe",
+      "duration": 6.846,
+      "rms_db": -19.5
+    },
+    {
+      "id": 167,
+      "audio": "wavs/txshd_0167_vtuber_fefe_03.wav",
+      "filename": "txshd_0167_vtuber_fefe_03.wav",
+      "episode": "VTuber Fefe",
+      "duration": 9.547,
+      "rms_db": -18.3
+    },
+    {
+      "id": 168,
+      "audio": "wavs/txshd_0168_vtuber_fefe_04.wav",
+      "filename": "txshd_0168_vtuber_fefe_04.wav",
+      "episode": "VTuber Fefe",
+      "duration": 8.216,
+      "rms_db": -17.6
+    },
+    {
+      "id": 169,
+      "audio": "wavs/txshd_0169_vtuber_fefe_05.wav",
+      "filename": "txshd_0169_vtuber_fefe_05.wav",
+      "episode": "VTuber Fefe",
+      "duration": 5.634,
+      "rms_db": -18.1
+    },
+    {
+      "id": 170,
+      "audio": "wavs/txshd_0170_vtuber_fefe_06.wav",
+      "filename": "txshd_0170_vtuber_fefe_06.wav",
+      "episode": "VTuber Fefe",
+      "duration": 5.465,
+      "rms_db": -17.4
+    }
+  ],
+  "zip_size_mb": 32.23
+}

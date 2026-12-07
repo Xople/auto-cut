@@ -19,6 +19,7 @@ src-tauri/binaries/*.exe
 
 # Legacy archived frontend (kept locally only)
 legacy/
+exports/
 
 # Tauri generated artifacts
 src-tauri/gen/
