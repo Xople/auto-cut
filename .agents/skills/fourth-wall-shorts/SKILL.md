@@ -11,6 +11,8 @@ Untuk klip landscape, buat timeline baru dengan `clip.layout` bernilai `blur_lan
 
 ## Hook dan cover
 
+Untuk membuat atau mengaudit cover, ikuti [skill cover-generation](../cover-generation/SKILL.md). Aturan berikut menjadi batas naratif dan identitas visual AutoCut.
+
 Buka dari frame pertama dengan pertanyaan, konsekuensi, atau kejutan paling kuat yang benar-benar dijawab oleh naskah. Tunjukkan objeknya agar pembuka terbaca juga saat suara mati. Bila kalimat pertama sudah kuat, pakai langsung. Untuk pembuka dari bagian lain rekaman, pilih kutipan pendek yang utuh maknanya, lalu potong langsung ke awal cerita. Hitung ulang waktu subtitle dan aksi Xish dari sambungan itu.
 
 Pilih satu detail visual yang menjawab hook. Pada cover Doom, perangkat kecil yang menjalankan game memberi arti konkret pada pertanyaan “semua benda?”. Untuk cerita tentang animasi Cuphead, satu pose yang beralih dari sketsa pensil ke tinta dan warna menjelaskan tekniknya. Pilih detail lain untuk cerita lain.

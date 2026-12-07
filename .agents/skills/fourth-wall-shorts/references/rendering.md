@@ -25,7 +25,7 @@ Tempatkan awal sampel klik pada frame pertama shot baru di timeline output setel
 
 Render gerak Xish, teks, dan transisi pada cadence timeline sejak komposisi. Dengan default 60 fps CFR, hitung posisi per 1/60 detik dan pertahankan tempo asli rekaman serta footage arsip. Periksa frame rate stream video utama, durasi audio, dan sambungan hook ke narasi.
 
-Ekspor pasangan `<nama>.mp4` dan `<nama>-Cover.jpg` (1080×1920, sRGB) dalam direktori yang sama. Jaga judul dan objek utama cover di bagian tengah agar tetap terbaca saat thumbnail diperkecil atau dipotong. Untuk pemutar lokal yang mendukung poster MP4, JPEG yang sama dapat disematkan sebagai `attached_pic` dengan video utama sebagai stream default.
+Ekspor pasangan `<nama>.mp4` dan `<nama>-Cover.jpg` (1080×1920, sRGB) dalam direktori yang sama. Jaga judul dan objek utama cover di bagian tengah agar tetap terbaca saat thumbnail diperkecil atau dipotong. Untuk cover, terapkan area aman `x = 80..920` dan `y = 250..1500`, periksa hasil pada lebar 180–270 px, lalu pastikan gambar masih menjelaskan cerita ketika hook ditutupi. Tambahkan teks setelah artwork selesai agar huruf tidak rusak; jangan memasukkan teks penting ke dalam hasil image generation. Untuk pemutar lokal yang mendukung poster MP4, JPEG yang sama dapat disematkan sebagai `attached_pic` dengan video utama sebagai stream default.
 
 ## Safe Zone Platform (TikTok, YouTube Shorts, Instagram Reels)
 
