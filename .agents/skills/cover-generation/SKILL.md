@@ -40,23 +40,25 @@ Sebelum prompting, tulis singkat:
 
 Periksa hasil terhadap referensi. Jangan mencampur desain karakter lain, mengubah anatomi, menambah jari, atau mengganti prop khas. Jangan memakai gaya 3D mengilap untuk subjek yang identitasnya 2D.
 
-## Susun komposisi
+## Susun komposisi (Gaya Paten AutoCut)
 
-Gunakan kanvas `1080×1920` dan patuhi safe zone gabungan platform:
+Gunakan kanvas `1080×1920` dengan **template editorial paten AutoCut** yang bersih, konsisten, dan tanpa kartu/mockup tambahan (lihat acuan resmi [single band Barbie](references/house-cover-single-barbie.jpg) dan [split band Zelda](references/house-cover-split-zelda.jpg)):
 
-- Area penting: `x = 80..920`, `y = 250..1500`.
-- Hook: maksimal dua baris, satu keluarga font, dua weight.
-- Bukti visual: minimal sekitar 55% dari tinggi area aman.
-- Xish: kecil sebagai reaksi, bukan stiker dekoratif; arahkan pandangan atau telunjuk ke bukti.
-- Latar: satu bidang atau satu setting yang sederhana. Area kosong adalah bagian komposisi.
+- **Latar belakang solid bertema subjek**: satu warna polos di atas dan bawah pita gambar (`y = 0..668` dan `y = 1555..1920`), diambil langsung dari dunia game/subjek (misalnya plum gelap `#53254C`, hijau hutan `#243628`, charcoal gelap `#1E2228`, atau ivory hangat `#F1F2EC`). Jangan memakai tekstur grunge, gradasi ramai, atau pola dekoratif.
+- **Blok judul kiri-atas (`x = 72..920`, `y = 250..565`)**:
+  1. **Eyebrow** (`y ≈ 265`, huruf kapital, `36–40 px`, bold sans, warna aksen terang atau kontras): nama game/subjek singkat, mis. `ZELDA · OCARINA OF TIME` atau `BARBIE REWIND`.
+  2. **Hook baris 1** (`y ≈ 395`, `96–108 px`, satu keluarga font bold seperti `DM Sans Bold` / `Inter Bold`, rata kiri, warna krem/putih hangat di latar gelap atau tinta gelap di latar terang).
+  3. **Hook baris 2** (`y ≈ 515`, ukuran dan font identik dengan baris 1, warna aksen khas dunia subjek).
+  - Total hook ideal 3–6 kata, maksimal 2 baris, selalu rata kiri, dan seluruh huruf berada di dalam `x = 72..920`.
+- **Pita bukti visual penuh kiri-ke-kanan (`x = 0..1080`, `y ≈ 668..1555`)**:
+  - **Mode tunggal (single band)**: satu frame gameplay/bukti asli yang tajam, terang, dan langsung menjawab hook, membentang penuh dari tepi kiri ke tepi kanan tanpa bingkai HP, tanpa kartu statistik melayang, dan tanpa border.
+  - **Mode perbandingan (split band)**: khusus topik remake/remaster, evolusi, atau before/after — dua frame membentang penuh (`x = 0..1080`) bertumpuk atas-bawah di dalam pita `y ≈ 668..1570` dengan celah tipis horizontal `12–16 px` berwarna latar solid di tengahnya (versi baru/modern di atas, versi lama/asli di bawah, atau sebaliknya sesuai alur cerita).
+- **Xish kecil di kiri bawah pita visual (`x ≈ 62..210`, tinggi `~210–240 px`)**:
+  - Tempel aset asli Xish pose `nunjuk-closed` menghadap/menunjuk ke kanan ke arah detail bukti, kaki menapak rapi di dekat tepi bawah pita gambar (`y ≈ 1545..1565`).
+  - Tanpa outline stiker putih tebal, tanpa drop shadow berat, dan tanpa balon/kartu tambahan di cover.
+- **Area bawah (`y = 1565..1920`)**: biarkan polos berwarna latar solid agar sepenuhnya bebas dari UI TikTok, YouTube Shorts, dan Instagram Reels.
 
-Susunan awal yang boleh dipakai:
-
-1. Hook di `y = 280..560`.
-2. Bukti visual di `y = 580..1270`.
-3. Reaksi Xish di kiri bawah, seluruh bagian penting tetap di atas `y = 1500`.
-
-Geser susunan bila karakter atau objek membutuhkan ruang. Jangan memaksa template bila hierarki cerita lebih jelas dengan crop rapat atau komposisi asimetris.
+Jangan menambahkan mockup bezel smartphone, kartu statistik mengambang, badge angka, atau kotak teks tambahan di atas/bawah pita gameplay; biarkan hook 2 baris + pita bukti visual penuh + reaksi kecil Xish yang bekerja.
 
 ## Larangan anti-slop
 

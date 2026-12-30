@@ -17,7 +17,7 @@ Buka dari frame pertama dengan pertanyaan, konsekuensi, atau kejutan paling kuat
 
 Pilih satu detail visual yang menjawab hook. Pada cover Doom, perangkat kecil yang menjalankan game memberi arti konkret pada pertanyaan “semua benda?”. Untuk cerita tentang animasi Cuphead, satu pose yang beralih dari sketsa pensil ke tinta dan warna menjelaskan tekniknya. Pilih detail lain untuk cerita lain.
 
-Susun thumbnail agar subjek, pertanyaan, dan bukti visual terbaca berurutan. Ambil warna dan bentuk huruf dari dunia subjek. Sisakan ruang di sekitar wajah dan kata penting. Tempatkan Xish menghadap detail yang ia tanggapi. Pakai aset asli untuk logo atau tangkapan layar yang berfungsi sebagai bukti. Ilustrasi editorial boleh memperagakan ide dari naskah.
+Susun thumbnail mengikuti **gaya paten AutoCut** di [skill cover-generation](../cover-generation/SKILL.md#susun-komposisi-gaya-paten-autocut): latar solid bertema dunia subjek di atas dan bawah, blok tipografi rata kiri (`eyebrow` kapital + hook 2 baris kontras dalam satu keluarga font di `x = 72..920`, `y = 250..565`), pita bukti gameplay asli membentang penuh tepi-ke-tepi (`x = 0..1080`, `y ≈ 668..1555`) dalam mode tunggal atau split atas-bawah untuk perbandingan remake/before-after, serta Xish kecil (`nunjuk-closed`) di pojok kiri bawah pita gambar menunjuk ke detail bukti — tanpa mockup bezel HP, kartu statistik mengambang, atau ornamen tambahan.
 
 Periksa hasil pada lebar 180–270 piksel. Tutupi judul sejenak: apakah gambar masih memberi petunjuk spesifik tentang cerita? Baca kembali setiap kata, periksa wajah, tangan, identitas Xish dan tepi crop. Jika bukti tenggelam, perbesar atau ganti gambar utama sebelum menambah ornamen. [Spesifikasi ekspor](references/rendering.md#ekspor-final-dan-cover)
 
