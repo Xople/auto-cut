@@ -1,18 +1,16 @@
 ---
 name: voxcpm2-shorts-script-v2
 description: >-
-  Poles satu atau banyak naskah YouTube Shorts Bahasa Indonesia sekaligus dengan
-  gaya kalem, grounded, anti-hiperbola, dan tanpa pola listicle kaku ("pertama,
-  kedua, terakhir"), lalu konversi ke format SCRIPTS siap paste untuk Cell 7
-  VoxCPM2 (TxShd_Voice_Clone_VoxCPM2.ipynb) dengan tag emosi per baris yang
-  natural, tempo stabil, bebas salah ucap/gumaman, serta nama file export
-  otomatis sesuai judul masing-masing skrip. Gunakan saat user meminta
-  menyesuaikan satu atau batch naskah Shorts untuk voiceover VoxCPM2.
+  Default untuk naskah Shorts Indonesia dan voiceover VoxCPM2 AutoCut.
+  Poles narasi santai dan susun MULTI_EMOTION_SCRIPT siap tempel ke Cell 6
+  Multi-Emotion LoRA dengan satu header gaya per segmen, untuk satu atau banyak naskah.
 ---
 
-# VoxCPM2 Shorts Script v2 (Satuan & Batch)
+# VoxCPM2 Shorts Script v2 — Multi-Emotion LoRA
 
-Ubah **satu atau beberapa naskah mentah YouTube Shorts sekaligus** menjadi cerita lisan yang **kalem, faktual, santai, dan mengalir**, lalu format menjadi blok `SCRIPTS = { ... }` multi-emosi untuk **Cell 7** di `voice-clone/TxShd_Voice_Clone_VoxCPM2.ipynb` dengan **nama file export WAV otomatis sesuai nama skrip**.
+Target utama adalah Cell 6 di `voice-clone/TxShd_MultiEmotion_LoRA_VoxCPM2.ipynb`.
+Jika pengguna menyertakan kode, ikuti parser dan preset di kode tersebut.
+Untuk permintaan eksplisit Cell 7 lama dengan SCRIPT_TEXT, gunakan v1.
 
 ## Prinsip Inti Gaya Kreator (v2)
 
@@ -39,48 +37,27 @@ Ubah **satu atau beberapa naskah mentah YouTube Shorts sekaligus** menjadi cerit
 
 ---
 
-## Alur Kerja 2 Tahap (Mendukung Satuan & Batch Sekaligus)
+## Alur kerja
 
-Kecuali user meminta langsung output final VoxCPM2, jalankan berurutan:
+Jika pengguna masih menyusun cerita, tampilkan draf lisan dan ringkasan revisi untuk ditinjau.
+Jika skrip sudah disetujui atau pengguna meminta format VoxCPM2, langsung berikan blok siap tempel.
+Pertahankan hook, maksud, dan gaya bahasa yang sudah disepakati.
 
-### Tahap 1 — Polish Storytelling (1 Skrip atau Banyak Skrip Sekaligus)
+## Kontrak Cell 6
 
-- **Mode Satuan (1 skrip):** tampilkan **Draft Skrip Storytelling** + ringkasan perubahan utama (+ opsi outro alternatif bila outro asli mengklaim pengalaman main game tertentu).
-- **Mode Batch (2+ skrip sekaligus):** proses **semua skrip dalam satu respons terstruktur**:
-  - Beri label bernomor + saran nama file export (slug): `### Skrip 1 — <nama_slug>` , `### Skrip 2 — <nama_slug>`, dst.
-  - Cantumkan draft storytelling bersih + catatan perubahan singkat (+ opsi outro alternatif bila perlu) untuk tiap skrip, supaya user bisa review/pilih outro semua skrip sekaligus dalam satu balasan (misal: *"skrip 1 oke, skrip 2 pakai outro alternatif, skrip 3 ganti..."*).
-- Tunggu konfirmasi user sebelum lanjut ke Tahap 2.
+- Berikan satu blok Python per naskah. Ganti definisi MULTI_EMOTION_SCRIPT yang ada sebelum parser. Bila pengguna hanya meminta isi, berikan teks di dalam kutip tiga saja.
+- Untuk beberapa naskah, jalankan satu per satu dengan OUTPUT_NAME berbeda. Jika dua assignment ditempel sekaligus, hanya yang terakhir diproses. Gunakan slug huruf kecil dengan underscore. Nama WAV juga memuat mode dan checkpoint.
+- Jangan gunakan SCRIPTS, SCRIPT_TEXT, atau arahan dalam tanda kurung di teks narasi. Cell 6 sendiri menyisipkan deskripsi gaya saat sintesis dengan kontrol gaya.
+- Setiap segmen dimulai dengan satu baris tersendiri berupa `[gaya]` atau `[gaya | petunjuk singkat]`. Tulis narasi di bawahnya. Jangan menaruh narasi di baris header.
+- Parser hanya memisahkan segmen saat menemukan header baru. Baris kosong diabaikan. Ulangi header meski gaya sama. Jangan sisakan header kosong atau teks sebelum header pertama.
+- Gunakan hanya kunci STYLE_PRESETS berikut untuk notebook ini.
+  - `conversational` untuk obrolan, pertanyaan, dan penjelasan santai. Jadikan ini gaya utama.
+  - `narration`, `informational`, `persuasive` untuk cerita, berita, dan ajakan.
+  - `excited`, `surprised`, `amused`, `annoyed`, `sad`, `whisper` sesuai konteks.
+- Untuk nuansa tambahan gunakan petunjuk Inggris pendek setelah pemisah, misalnya `[conversational | curious question]`. Jangan gunakan curious atau casual sebagai nama preset. Hindari arahan tempo ekstrem.
+- Satu segmen idealnya satu kalimat utuh sekitar 9–22 kata. Pertahankan hook pendek yang natural. Pakai tanda baca jelas dan hindari elipsis, emoji, penomoran, serta arahan visual di narasi.
 
----
-
-### Tahap 2 — Format ke `SCRIPTS` VoxCPM2 Cell 7 (Export Nama Otomatis)
-
-Setelah naskah disetujui, keluarkan **satu blok Python `SCRIPTS = { ... }`** yang siap langsung **copy-paste ke Cell 7** `TxShd_Voice_Clone_VoxCPM2.ipynb`:
-- Setiap kunci dictionary menjadi **nama file export WAV otomatis** (contoh: `"gossip_harbor"` → `gossip_harbor.wav`, `"shared_custody"` → `shared_custody.wav`).
-- Aturan penamaan kunci (slug): **huruf kecil, dipisah underscore (`_`), singkat & deskriptif** (tanpa spasi/simbol; untuk batch boleh ditambah prefix nomor bila user meminta urutan, misal `"01_gossip_harbor"` atau langsung `"gossip_harbor"`).
-- Di Cell 7, model VoxCPM2 di-load **hanya 1 kali** ke GPU lalu memproses seluruh skrip di `SCRIPTS`, menyimpan semua `.wav` ke Google Drive sesuai nama kunci, dan otomatis mengemas menjadi 1 file `.zip` saat mengunduh jika jumlah skrip lebih dari 1.
-
-#### 1. Aturan Tag Emosi `(...)`
-- Letakkan tag **hanya di paling awal setiap baris**: `(deskripsi singkat) Teks kalimat.`
-- **Dilarang** memakai tag kurung siku (`[excited]`) atau menaruh `(...)` di tengah kalimat karena VoxCPM2 akan membacakannya sebagai suara.
-- Gunakan tag **singkat dan tenang (2–3 kata bahasa Inggris)** pada tempo normal.
-- **Dilarang** memakai `faster`, `slightly faster`, `strong emphasis`, atau menumpuk 4–5 kata sifat sekaligus (membuat suara ngebut, tidak natural, dan menelan kata).
-
-**Bank tag aman yang sudah teruji:**
-- Hook / pembuka: `(curious, moderate pace)`
-- Konteks / info: `(casual, relaxed pace)`, `(conversational, clear voice)`, `(casual, friendly tone)`
-- Fakta mengejutkan: `(surprised, steady pace)`, `(impressed, moderate pace)`
-- Penjelasan / detail: `(thoughtful, clear voice)`, `(friendly, steady pace)`
-- Jembatan opini/debat: `(casual, intrigued tone)`, `(confident, friendly tone)`
-- Penutup ringan: `(relaxed, cheerful tone)`, `(friendly, playful question)`
-
-#### 2. Ritme & Panjang Baris
-- **1 baris = 1 kalimat utuh** dengan panjang ideal **9–22 kata**.
-- Pecah kalimat yang melebihi ~22 kata (terutama yang memuat banyak angka ejaan panjang) agar tidak kehabisan napas atau menelan suku kata.
-- Hindari baris terlalu pendek (`< 8 kata`) agar tidak memicu *trailing hallucination* (gumaman di ujung kalimat).
-- **Hindari ellipsis (`...`)** di tengah kalimat; gunakan koma `,`, titik `.`, atau tanda tanya `?` yang tegas.
-
-#### 3. Normalisasi Ejaan Anti-Salah-Ucap
+## Normalisasi Ejaan Anti-Salah-Ucap
 - **Tahun, angka, & urutan:** eja dalam Bahasa Indonesia agar tidak terbaca bahasa Inggris:
   - `2026` → `dua ribu dua puluh enam`, `1996` → `sembilan belas sembilan enam`
   - `111 juta` → `seratus sebelas juta`, `52,6 juta` → `lima puluh dua koma enam juta`
@@ -102,61 +79,37 @@ Setelah naskah disetujui, keluarkan **satu blok Python `SCRIPTS = { ... }`** yan
 
 ---
 
-## Rekomendasi Setting Cell 7 & Troubleshooting
-
-Sertakan pengingat singkat ini bersama output `SCRIPTS`:
-- `INFER_MODE`: **`LoRA + Controllable Style`**
-- `CFG_VALUE`: **`1.8` – `2.0`** (default Cell 7: `1.9`)
-- `PARAGRAPH_PAUSE_SEC`: **`0.12` – `0.15`** (default Cell 7: `0.14`)
-- `RETRY_BADCASE`: **`True`** (otomatis mengulang baris yang terdeteksi bergumam/kebablasan).
-- `APPEND_TIMESTAMP`: **`False`** untuk nama file bersih persis sesuai kunci skrip (`nama_skrip.wav`), atau **`True`** jika ingin menyimpan banyak variasi take tanpa menimpa file lama.
-- Jika masih ada 1 baris yang bergumam di akhir (*trailing hallucination*), cukup ganti angka **`SEED`** lalu Run ulang.
-
----
-
-## Contoh Referensi Batch v2 (`SCRIPTS` Siap Paste ke Cell 7)
+## Contoh siap tempel
 
 ```python
-SCRIPTS = {
-    "gossip_harbor": """
-(curious, moderate pace) Lu tau gak sih, ada game merge yang berhasil jadi game mobile paling cuan nomor dua di dunia?
+OUTPUT_NAME = "snowball_moba"
+MULTI_EMOTION_SCRIPT = """
+[conversational | curious question]
+Snowball di game moba tuh apa deh sebenernya?
 
-(casual, relaxed pace) Game ini namanya Gossip Harbor, game merge dengan cerita drama buatan Microfun dari Cina.
+[conversational]
+Misalnya nih, lu main di gold lane dan berhasil nge-kill marksman lawan.
 
-(conversational, clear voice) Menurut Sensor Tower, di Agustus dua ribu dua puluh enam, Gossip Harbor jadi game mobile dengan pendapatan terbesar nomor dua di dunia.
+[conversational]
+Lu bisa beli item lebih dulu, terus tiap dia mau ambil minion, lu cicil.
 
-(casual, friendly tone) Dan ini pertama kalinya Gossip Harbor berhasil nembus posisi setinggi itu.
+[amused]
+Padahal lu baru nge-kill dia sekali, tapi selisih gold kalian makin jauh.
 
-(impressed, moderate pace) Dari laporan Attn Economy yang dikutip Mobile Gamer, pendapatannya di bulan itu sekitar seratus sebelas juta dolar, rekor bulanan tertingginya.
+[conversational | clear emphasis]
+Nah, pas lu pake keunggulan tadi buat makin unggul, itu yang namanya snowball.
 
-(thoughtful, clear voice) Waktu itu kebetulan lagi ada event ulang tahun keempat.
+[conversational | gentle warning]
+Tapi kalo udah unggul, jangan malah maju sendirian lawan lima orang.
 
-(surprised, steady pace) Yang bikin kaget, pencapaian ini bikin Gossip Harbor ngalahin Whiteout Survival sama Royal Match!
-
-(confident, friendly tone) Jujur, gua gak nyangka game gabungin barang sambil baca drama bisa segede ini.
-
-(friendly, playful question) Kalo lu sendiri, pernah nyobain main game merge gak?
-""",
-    "shared_custody": """
-(curious, moderate pace) Kebayang gak sih, ada game co-op yang nyuruh lu sama temen jagain anak raja iblis?
-
-(casual, relaxed pace) Game ini namanya Shared Custody, buatan Eat Pant, duo developer dari Selandia Baru yang sebelumnya bikin Teeto.
-
-(conversational, clear voice) Tapi sampe sekarang, game ini memang belum punya tanggal rilis resmi.
-
-(friendly, steady pace) Di sini lu bareng maksimal tiga temen jadi iblis yang dapet hak asuh sementara buat Sprog.
-
-(casual, clear voice) Dia ini pewaris tahta neraka yang harus lu anterin sampe ke Unholy Gates.
-
-(thoughtful, clear voice) Masalahnya, Sprog banyak maunya, mulai dari minta digendong pemain tertentu, minta dihibur, sampe minta tumbal.
-
-(casual, friendly tone) Dan biasanya, nurutin semua maunya dia jadi pilihan yang paling aman.
-
-(surprised, steady pace) Udah gitu, tiap kena damage atau kelamaan gendong Sprog, burn out lu naik, dan makin capek bakal makin susah gerak.
-
-(confident, friendly tone) Kalo main bareng temen, kayaknya game ini bakal lebih cepet bikin ribut daripada kelar misinya.
-
-(friendly, playful question) Lu ada temen gak yang cocok diajak mabar game rusuh kayak gini?
-""",
-}
+[conversational | friendly advice]
+Mumpung musuh mundur, ajak tim lu buat ngambil turret atau Lord.
+"""
 ```
+
+## Pemeriksaan sebelum render
+
+- Hitung header valid dan cocokkan dengan jumlah segmen yang diharapkan. Periksa setiap teks bebas tag, urutan preset sesuai, dan tiap blok punya narasi. Bila tersedia, uji dengan parser notebook tanpa menjalankan inference.
+- Beri tahu pengguna jumlah blok yang seharusnya muncul pada log Segmen. Contoh di atas menghasilkan 7 blok. Bila seluruh naskah menjadi satu blok, periksa format header sebelum mengubah seed atau checkpoint.
+- Untuk pengujian awal gunakan mode `Multi-Emotion LoRA + Controllable Style (Rekomendasi Tahap B)`, CFG_VALUE 1.8, NUM_TAKES 1, RETRY_BADCASE True. Untuk Shorts, coba SEGMENT_PAUSE_SEC 0.15 bila jeda bawaan 0.65 terasa terlalu panjang.
+- Mode Ultimate dengan pasangan referensi dan transkrip memakai prompt kloning tanpa menyisipkan style_desc. Jangan menjanjikan petunjuk tambahan akan terdengar atau audio bebas gumaman. Jika satu segmen bermasalah, sederhanakan ejaan atau pecah kalimatnya lalu coba seed berbeda.

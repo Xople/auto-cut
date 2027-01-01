@@ -1,16 +1,14 @@
 ---
 name: voxcpm2-shorts-script-v1
 description: >-
-  Ubah dan poles naskah YouTube Shorts Bahasa Indonesia agar lebih engage tanpa
-  pola listicle kaku ("pertama, kedua, terakhir"), lalu konversi menjadi format
-  SCRIPT_TEXT siap pakai untuk Cell 7 VoxCPM2 (TxShd_Voice_Clone_VoxCPM2.ipynb)
-  dengan tag emosi per baris yang natural, tempo stabil, dan bebas salah ucap
-  atau gumaman di ujung kalimat. Gunakan saat user meminta menyesuaikan naskah
-  Shorts untuk voiceover VoxCPM2 atau membuat naskah lebih engaging sebelum
-  sintesis suara.
+  Khusus permintaan eksplisit format lama SCRIPT_TEXT untuk Cell 7
+  TxShd_Voice_Clone_VoxCPM2.ipynb. Untuk VoxCPM2 umum, Multi-Emotion LoRA,
+  Cell 6 atau MULTI_EMOTION_SCRIPT gunakan voxcpm2-shorts-script-v2.
 ---
 
-# VoxCPM2 Shorts Script v1
+# VoxCPM2 Shorts Script v1 (legacy)
+
+Jika input memakai MULTI_EMOTION_SCRIPT atau parser block_re, beralih ke voxcpm2-shorts-script-v2 sebelum menyusun output.
 
 Ubah naskah mentah YouTube Shorts menjadi **cerita lisan yang mengalir dan engage**, lalu format menjadi `SCRIPT_TEXT` multi-emosi untuk **Cell 7** di `voice-clone/TxShd_Voice_Clone_VoxCPM2.ipynb`.
 
